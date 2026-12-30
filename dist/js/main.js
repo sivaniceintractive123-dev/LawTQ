@@ -87,7 +87,7 @@ document.querySelectorAll('[data-carousel]').forEach(carousel=>{
     const selected=item===card;
     item.classList.toggle('team-editorial-featured',selected);
     item.classList.remove('team-selection-enter','glass-spotlight-active');
-    item.querySelector('.team-editorial-label').textContent=selected?'Featured profile':'Legal team profile';
+    item.querySelector('.team-editorial-label').textContent=selected?'Featured profile':'HVAC team profile';
     item.querySelector('[data-team-select]').hidden=selected;
    });
    featured.append(card);stack.append(...cards.filter(item=>item!==card));
