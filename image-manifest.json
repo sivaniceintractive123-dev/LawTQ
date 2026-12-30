@@ -250,5 +250,24 @@
         "width": 1275
       }
     ]
+  },
+  "images/hero-hvac.webp": {
+    "width": 1672,
+    "height": 941,
+    "variants": [
+      {
+        "file": "images/hero-hvac-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/hero-hvac-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/hero-hvac.webp",
+        "width": 1672
+      }
+    ],
+    "source": "AI-generated illustrative HVAC technician scene, OpenAI image generation"
   }
 }

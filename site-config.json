@@ -1753,8 +1753,8 @@
     }
   ],
   "homepageSectionOrder": [
-    "services",
     "about",
+    "services",
     "audience",
     "projects",
     "team",
