@@ -181,6 +181,144 @@
       "credit": "Jaimes Renz Tormis",
       "url": "https://unsplash.com/photos/roDkXfvyCTU",
       "alt": "Modern commercial interior with greenery"
+    },
+    {
+      "image": "images/roof-cooling-units.webp",
+      "credit": "Mauro Romero",
+      "url": "https://unsplash.com/photos/two-white-devices-on-a-rooftop-against-a-cloudy-sky-vlnrYz_o7P0",
+      "alt": "Two white devices on a rooftop against a cloudy sky"
+    },
+    {
+      "image": "images/industrial-cooling-towers.webp",
+      "credit": "Kayven",
+      "url": "https://unsplash.com/photos/industrial-cooling-towers-on-a-rooftop-XoU0NEvH7wU",
+      "alt": "Industrial cooling towers on a rooftop"
+    },
+    {
+      "image": "images/city-roof-ventilation.webp",
+      "credit": "N1CE",
+      "url": "https://unsplash.com/photos/rooftop-industrial-ventilation-units-with-city-buildings-in-background-mVERxqJUmmA",
+      "alt": "Rooftop industrial ventilation units with city buildings in background"
+    },
+    {
+      "image": "images/building-rooftop-ac.webp",
+      "credit": "Trương Tuyết Ly",
+      "url": "https://unsplash.com/photos/white-building-with-air-conditioning-units-on-rooftop-nSNWtsZbkMA",
+      "alt": "White building with air conditioning units on rooftop"
+    },
+    {
+      "image": "images/roof-vent-detail.webp",
+      "credit": "Belov Sergey",
+      "url": "https://unsplash.com/photos/metal-roof-with-a-ventilation-vent-M0rIVjcWMkE",
+      "alt": "Metal roof with a ventilation vent"
+    },
+    {
+      "image": "images/aging-rooftop-ac.webp",
+      "credit": "Mohamed Benziane",
+      "url": "https://unsplash.com/photos/old-air-conditioner-unit-on-a-building-rooftop-pHN32H66wf4",
+      "alt": "Old air conditioner unit on a building rooftop"
+    },
+    {
+      "image": "images/commercial-roof-units.webp",
+      "credit": "jens schwan",
+      "url": "https://unsplash.com/photos/a-large-air-conditioner-sitting-on-top-of-a-roof-_Uueb7Rme-U",
+      "alt": "A large air conditioner sitting on top of a roof"
+    },
+    {
+      "image": "images/wall-ac-inspection.webp",
+      "credit": "Juan Pablo",
+      "url": "https://unsplash.com/photos/air-conditioning-unit-mounted-on-a-white-wall-mIDu8qsXAyU",
+      "alt": "Air conditioning unit mounted on a white wall"
+    },
+    {
+      "image": "images/humidifier-mist.webp",
+      "credit": "zeliang xiao",
+      "url": "https://unsplash.com/photos/a-white-humidifier-emits-mist-on-a-wooden-desk-tqIaIls1eJY",
+      "alt": "A white humidifier emits mist on a wooden desk"
+    },
+    {
+      "image": "images/digital-thermostat.webp",
+      "credit": "HUUM",
+      "url": "https://unsplash.com/photos/a-modern-black-thermostat-mounted-on-a-wall-j5UKEK7w8DQ",
+      "alt": "A modern black thermostat mounted on a wall"
+    },
+    {
+      "image": "images/compact-humidifier.webp",
+      "credit": "Peter Plashkin",
+      "url": "https://unsplash.com/photos/white-and-brown-humidifier-S0Qb-20AsQ0",
+      "alt": "White and brown humidifier"
+    },
+    {
+      "image": "images/portable-air-conditioner.webp",
+      "credit": "Fujiphilm",
+      "url": "https://unsplash.com/photos/a-white-air-conditioner-sitting-under-a-table-oodKiqDIyCE",
+      "alt": "A white air conditioner sitting under a table"
+    },
+    {
+      "image": "images/home-air-purifier.webp",
+      "credit": "Miles Chang",
+      "url": "https://unsplash.com/photos/a-plant-in-a-pot-next-to-an-air-purifier-S9VzEHIxD1c",
+      "alt": "A plant in a pot next to an air purifier"
+    },
+    {
+      "image": "images/dual-outdoor-unit.webp",
+      "credit": "ChaseMCcave",
+      "url": "https://unsplash.com/photos/an-air-conditioning-unit-is-mounted-on-a-wall-VdtIwqWTh78",
+      "alt": "An air conditioning unit is mounted on a wall"
+    },
+    {
+      "image": "images/shaded-ac-unit.webp",
+      "credit": "Volodymyr Kozhevnikov",
+      "url": "https://unsplash.com/photos/air-conditioning-unit-on-grey-wall-AKxk8JOqLtM",
+      "alt": "Air conditioning unit on grey wall"
+    },
+    {
+      "image": "images/exterior-condenser.webp",
+      "credit": "Vladislav Nikonov",
+      "url": "https://unsplash.com/photos/white-air-condenser-unit-JBw9IlbHhVY",
+      "alt": "White air condenser unit"
+    },
+    {
+      "image": "images/industrial-equipment-interior.webp",
+      "credit": "Dave Meckler",
+      "url": "https://unsplash.com/photos/industrial-interior-with-large-machinery-and-pipes-vIdQ3jScGrg",
+      "alt": "Industrial interior with large machinery and pipes"
+    },
+    {
+      "image": "images/outdoor-wall-ac.webp",
+      "credit": "Kilian Murphy",
+      "url": "https://unsplash.com/photos/an-outdoor-air-conditioning-unit-mounted-on-a-wall-RH0pVtmGP6w",
+      "alt": "An outdoor air conditioning unit mounted on a wall"
+    },
+    {
+      "image": "images/industrial-duct-structures.webp",
+      "credit": "Jakub Żerdzicki",
+      "url": "https://unsplash.com/photos/industrial-complex-with-large-metal-pipes-and-structures-TKJffuIcZu4",
+      "alt": "Industrial complex with large metal pipes and structures"
+    },
+    {
+      "image": "images/smart-home-control.webp",
+      "credit": "HUUM",
+      "url": "https://unsplash.com/photos/modern-smart-home-control-panel-on-white-wall-RMdMq47NDcU",
+      "alt": "Modern smart home control panel on white wall"
+    },
+    {
+      "image": "images/mechanical-room-pipes.webp",
+      "credit": "John Crix",
+      "url": "https://unsplash.com/photos/industrial-pipes-and-machinery-in-a-dark-confined-space-letkPVWDX3Y",
+      "alt": "Industrial pipes and machinery in a dark, confined space."
+    },
+    {
+      "image": "images/thermostat-adjustment.webp",
+      "credit": "HUUM",
+      "url": "https://unsplash.com/photos/hand-adjusting-a-digital-thermostat-display-mi95KiB9934",
+      "alt": "Hand adjusting a digital thermostat display"
+    },
+    {
+      "image": "images/mechanical-valves.webp",
+      "credit": "Alexandre Daoust",
+      "url": "https://unsplash.com/photos/row-of-industrial-valves-with-red-wheels-j1Uvxlp5FCI",
+      "alt": "Row of industrial valves with red wheels"
     }
   ],
   "services": [
@@ -226,8 +364,8 @@
       "slug": "air-conditioning-replacement",
       "name": "Air Conditioning Replacement",
       "category": "Residential",
-      "image": "home.webp",
-      "alt": "Outdoor heat pump units at a residence",
+      "image": "exterior-condenser.webp",
+      "alt": "White air condenser unit",
       "summary": "Compare repair and replacement options based on unit condition, load, compatibility and operating costs.",
       "signs": [
         "Equipment is aging or frequently fails",
@@ -245,8 +383,8 @@
       "slug": "air-conditioning-maintenance",
       "name": "Air Conditioning Maintenance",
       "category": "Residential",
-      "image": "ac.webp",
-      "alt": "Air conditioning condenser in sunlight",
+      "image": "service-air-conditioning-maintenance.webp",
+      "alt": "Technician carefully inspecting an outdoor residential air conditioning condenser with appropriate service tools",
       "summary": "Review coils, drainage, filters and operating performance ahead of the cooling season.",
       "signs": [
         "Seasonal service is due",
@@ -264,8 +402,8 @@
       "slug": "heating-system-installation",
       "name": "Heating System Installation",
       "category": "Residential",
-      "image": "heating.webp",
-      "alt": "Mechanical heating system pipes and valves",
+      "image": "service-heating-system-installation.webp",
+      "alt": "New residential central heating furnace being installed in a neat utility room, clearly visible HVAC unit and technician",
       "summary": "Plan a heating system matched to building needs, distribution, controls and safe operation.",
       "signs": [
         "Planning a new space or system",
@@ -283,8 +421,8 @@
       "slug": "heating-system-repair",
       "name": "Heating System Repair",
       "category": "Residential",
-      "image": "technician.webp",
-      "alt": "Technician working on an outdoor air conditioning unit",
+      "image": "service-heating-system-repair.webp",
+      "alt": "Expert technician diagnosing a residential heating system in an organized utility room with a handheld diagnostic meter",
       "summary": "Investigate a heating system that fails to start, cycles frequently or delivers inconsistent warmth.",
       "signs": [
         "The system is not operating as expected",
@@ -302,8 +440,8 @@
       "slug": "heating-system-replacement",
       "name": "Heating System Replacement",
       "category": "Residential",
-      "image": "heat-pump.webp",
-      "alt": "Outdoor heat pump beside a brick home",
+      "image": "service-heating-system-replacement.webp",
+      "alt": "Modern replacement residential heating equipment, a new sleek furnace in a bright clean mechanical space",
       "summary": "Compare suitable equipment options and discuss compatibility with existing distribution and controls.",
       "signs": [
         "Equipment is aging or frequently fails",
@@ -321,8 +459,8 @@
       "slug": "heating-system-maintenance",
       "name": "Heating System Maintenance",
       "category": "Residential",
-      "image": "heating.webp",
-      "alt": "Mechanical heating system pipes and valves",
+      "image": "service-heating-system-maintenance.webp",
+      "alt": "Professional inspecting a residential boiler and its visible pipes in a clean utility room",
       "summary": "Schedule qualified seasonal inspection of heating performance, components and controls.",
       "signs": [
         "Seasonal service is due",
@@ -340,8 +478,8 @@
       "slug": "furnace-installation",
       "name": "Furnace Installation",
       "category": "Residential",
-      "image": "heating.webp",
-      "alt": "Mechanical heating system pipes and valves",
+      "image": "service-furnace-installation.webp",
+      "alt": "Brand-new residential forced-air furnace with sheet metal connection being checked during installation",
       "summary": "Review furnace capacity, venting, airflow and professional commissioning requirements.",
       "signs": [
         "Planning a new space or system",
@@ -359,8 +497,8 @@
       "slug": "furnace-repair",
       "name": "Furnace Repair",
       "category": "Residential",
-      "image": "technician.webp",
-      "alt": "Technician working on an outdoor air conditioning unit",
+      "image": "service-furnace-repair.webp",
+      "alt": "Technician inspecting the inside of a residential furnace with access panel open, clean utility room",
       "summary": "Arrange qualified assessment of ignition, controls, airflow and heating system faults.",
       "signs": [
         "The system is not operating as expected",
@@ -378,8 +516,8 @@
       "slug": "furnace-maintenance",
       "name": "Furnace Maintenance",
       "category": "Residential",
-      "image": "heating.webp",
-      "alt": "Mechanical heating system pipes and valves",
+      "image": "service-furnace-maintenance.webp",
+      "alt": "Technician replacing a furnace air filter in a neat residential equipment closet",
       "summary": "Plan preventive checks of safety controls, filtration and furnace operation before colder weather.",
       "signs": [
         "Seasonal service is due",
@@ -416,8 +554,8 @@
       "slug": "heat-pump-repair",
       "name": "Heat Pump Repair",
       "category": "Residential",
-      "image": "technician.webp",
-      "alt": "Technician working on an outdoor air conditioning unit",
+      "image": "service-heat-pump-repair.webp",
+      "alt": "HVAC technician servicing a residential outdoor heat pump in daylight",
       "summary": "Investigate low output, abnormal cycling, defrost issues and heating or cooling performance.",
       "signs": [
         "The system is not operating as expected",
@@ -435,8 +573,8 @@
       "slug": "heat-pump-maintenance",
       "name": "Heat Pump Maintenance",
       "category": "Residential",
-      "image": "heat-pump.webp",
-      "alt": "Outdoor heat pump beside a brick home",
+      "image": "home.webp",
+      "alt": "Outdoor heat pump units at a residence",
       "summary": "Plan seasonal heat pump checks, outdoor coil condition and performance review.",
       "signs": [
         "Seasonal service is due",
@@ -473,8 +611,8 @@
       "slug": "ductless-mini-split-repair",
       "name": "Ductless Mini-Split Repair",
       "category": "Residential",
-      "image": "mini-split.webp",
-      "alt": "Mini-split outdoor unit mounted outside a home",
+      "image": "dual-outdoor-unit.webp",
+      "alt": "An air conditioning unit is mounted on a wall",
       "summary": "Investigate inconsistent room temperature, fault indicators and drainage or airflow symptoms.",
       "signs": [
         "The system is not operating as expected",
@@ -492,8 +630,8 @@
       "slug": "ductless-mini-split-maintenance",
       "name": "Ductless Mini-Split Maintenance",
       "category": "Residential",
-      "image": "technician.webp",
-      "alt": "Technician working on an outdoor air conditioning unit",
+      "image": "service-ductless-mini-split-maintenance.webp",
+      "alt": "Technician cleaning the filter of a wall-mounted ductless mini-split indoor unit in a modern room",
       "summary": "Arrange qualified inspection of indoor filters, coils, drain condition and outdoor performance.",
       "signs": [
         "Seasonal service is due",
@@ -530,8 +668,8 @@
       "slug": "smart-thermostat-installation",
       "name": "Smart Thermostat Installation",
       "category": "Residential",
-      "image": "thermostat.webp",
-      "alt": "Wall-mounted thermostat dial",
+      "image": "digital-thermostat.webp",
+      "alt": "A modern black thermostat mounted on a wall",
       "summary": "Review system wiring compatibility, scheduling features and connected control options.",
       "signs": [
         "Planning a new space or system",
@@ -549,8 +687,8 @@
       "slug": "hvac-system-replacement",
       "name": "HVAC System Replacement",
       "category": "Residential",
-      "image": "home.webp",
-      "alt": "Outdoor heat pump units at a residence",
+      "image": "shaded-ac-unit.webp",
+      "alt": "Exterior air conditioning equipment on a shaded wall",
       "summary": "Compare complete-system options based on equipment condition, comfort priorities and building needs.",
       "signs": [
         "Equipment is aging or frequently fails",
@@ -587,8 +725,8 @@
       "slug": "commercial-hvac-repair",
       "name": "Commercial HVAC Repair",
       "category": "Commercial",
-      "image": "technician.webp",
-      "alt": "Technician working on an outdoor air conditioning unit",
+      "image": "service-commercial-hvac-repair.webp",
+      "alt": "Commercial HVAC technician inspecting a large rooftop air handling unit in a professional work environment",
       "summary": "Assess unexpected system faults and help plan service around business needs.",
       "signs": [
         "The system is not operating as expected",
@@ -625,8 +763,8 @@
       "slug": "commercial-air-conditioning",
       "name": "Commercial Air Conditioning",
       "category": "Commercial",
-      "image": "commercial.webp",
-      "alt": "Suspended commercial HVAC unit",
+      "image": "building-rooftop-ac.webp",
+      "alt": "White building with air conditioning units on rooftop",
       "summary": "Explore cooling options for offices, retail areas and other commercial comfort zones.",
       "signs": [
         "Comfort or air distribution concerns",
@@ -682,8 +820,8 @@
       "slug": "commercial-heat-pumps",
       "name": "Commercial Heat Pumps",
       "category": "Commercial",
-      "image": "heat-pump.webp",
-      "alt": "Outdoor heat pump beside a brick home",
+      "image": "commercial-roof-units.webp",
+      "alt": "A large air conditioner sitting on top of a roof",
       "summary": "Assess heat-pump applications for commercial heating, cooling and multi-zone requirements.",
       "signs": [
         "Comfort or air distribution concerns",
@@ -720,8 +858,8 @@
       "slug": "commercial-hvac-system-replacement",
       "name": "Commercial HVAC System Replacement",
       "category": "Commercial",
-      "image": "fans.webp",
-      "alt": "Industrial rooftop cooling fans",
+      "image": "roof-cooling-units.webp",
+      "alt": "Two white devices on a rooftop against a cloudy sky",
       "summary": "Plan replacement scope, shutdown windows and integration with existing mechanical systems.",
       "signs": [
         "Equipment is aging or frequently fails",
@@ -739,8 +877,8 @@
       "slug": "hvac-system-design-and-planning",
       "name": "HVAC System Design and Planning",
       "category": "Commercial",
-      "image": "commercial.webp",
-      "alt": "Suspended commercial HVAC unit",
+      "image": "service-hvac-system-design-and-planning.webp",
+      "alt": "HVAC planning consultation: two professionals reviewing HVAC building mechanical plans on a tablet and paper in a clean engineering office",
       "summary": "Discuss load assessment, zoning, equipment placement and coordination with qualified design professionals.",
       "signs": [
         "Comfort or air distribution concerns",
@@ -758,8 +896,8 @@
       "slug": "commercial-hvac-diagnostics",
       "name": "Commercial HVAC Diagnostics",
       "category": "Commercial",
-      "image": "thermostat.webp",
-      "alt": "Wall-mounted thermostat dial",
+      "image": "service-commercial-hvac-diagnostics.webp",
+      "alt": "Commercial HVAC technician reviewing a building automation diagnostic control panel",
       "summary": "Review reported faults, control trends, equipment condition and the diagnostic scope.",
       "signs": [
         "The system is not operating as expected",
@@ -777,8 +915,8 @@
       "slug": "commercial-preventive-maintenance",
       "name": "Commercial Preventive Maintenance",
       "category": "Commercial",
-      "image": "rooftop.webp",
-      "alt": "Rooftop ventilation equipment",
+      "image": "service-commercial-preventive-maintenance.webp",
+      "alt": "Professional commercial preventive maintenance inspection of HVAC air handler in a clean mechanical room",
       "summary": "Create a configurable inspection schedule for rooftop, packaged and mechanical equipment.",
       "signs": [
         "Seasonal service is due",
@@ -796,8 +934,8 @@
       "slug": "mechanical-room-hvac-services",
       "name": "Mechanical Room HVAC Services",
       "category": "Commercial",
-      "image": "heating.webp",
-      "alt": "Mechanical heating system pipes and valves",
+      "image": "mechanical-valves.webp",
+      "alt": "Row of industrial valves with red wheels",
       "summary": "Review the condition and service access of mechanical equipment, pumps, pipes and related components.",
       "signs": [
         "Comfort or air distribution concerns",
@@ -815,8 +953,8 @@
       "slug": "industrial-hvac-solutions",
       "name": "Industrial HVAC Solutions",
       "category": "Commercial",
-      "image": "fans.webp",
-      "alt": "Industrial rooftop cooling fans",
+      "image": "industrial-cooling-towers.webp",
+      "alt": "Industrial cooling towers on a rooftop",
       "summary": "Discuss specialized industrial ventilation and climate requirements; availability must be confirmed.",
       "signs": [
         "Comfort or air distribution concerns",
@@ -834,8 +972,8 @@
       "slug": "indoor-air-quality-assessment",
       "name": "Indoor Air Quality Assessment",
       "category": "Indoor Air Quality",
-      "image": "air-quality.webp",
-      "alt": "Illustrative air purifier",
+      "image": "service-indoor-air-quality-assessment.webp",
+      "alt": "Technician evaluating indoor air quality with a handheld measurement instrument in a bright contemporary living room",
       "summary": "Discuss comfort, ventilation, filtration and humidity concerns and appropriate professional assessment.",
       "signs": [
         "Comfort or air distribution concerns",
@@ -872,8 +1010,8 @@
       "slug": "air-filtration-installation",
       "name": "Air Filtration Installation",
       "category": "Indoor Air Quality",
-      "image": "ductwork.webp",
-      "alt": "Commercial HVAC ductwork and air vent",
+      "image": "service-air-filtration-installation.webp",
+      "alt": "Close-up of a qualified technician fitting a large pleated HVAC air filter into an air handler",
       "summary": "Review filter fit, airflow resistance and appropriate filtration choices with a technician.",
       "signs": [
         "Planning a new space or system",
@@ -891,8 +1029,8 @@
       "slug": "hepa-filtration-solutions",
       "name": "HEPA Filtration Solutions",
       "category": "Indoor Air Quality",
-      "image": "air-quality.webp",
-      "alt": "Illustrative air purifier",
+      "image": "service-hepa-filtration-solutions.webp",
+      "alt": "Clean HEPA filter cartridge and pleated filtration media at close range beside an air purification unit",
       "summary": "Explore HEPA options where applicable; confirm air-handler compatibility before installation.",
       "signs": [
         "Comfort or air distribution concerns",
@@ -910,8 +1048,8 @@
       "slug": "whole-home-air-purifiers",
       "name": "Whole-Home Air Purifiers",
       "category": "Indoor Air Quality",
-      "image": "air-quality.webp",
-      "alt": "Illustrative air purifier",
+      "image": "home-air-purifier.webp",
+      "alt": "A plant in a pot next to an air purifier",
       "summary": "Consider central air-cleaning options, system airflow and filter maintenance needs.",
       "signs": [
         "Comfort or air distribution concerns",
@@ -929,8 +1067,8 @@
       "slug": "humidity-control-systems",
       "name": "Humidity Control Systems",
       "category": "Indoor Air Quality",
-      "image": "interior.webp",
-      "alt": "Modern commercial interior with greenery",
+      "image": "compact-humidifier.webp",
+      "alt": "White and brown humidifier",
       "summary": "Discuss indoor humidity concerns and potential humidification or dehumidification solutions.",
       "signs": [
         "Comfort or air distribution concerns",
@@ -948,8 +1086,8 @@
       "slug": "dehumidifier-installation",
       "name": "Dehumidifier Installation",
       "category": "Indoor Air Quality",
-      "image": "air-quality.webp",
-      "alt": "Illustrative air purifier",
+      "image": "service-dehumidifier-installation.webp",
+      "alt": "A modern dehumidifier installed in a tidy residential utility space with clean walls",
       "summary": "Review excess humidity, suitable capacity, drainage and placement for professional installation.",
       "signs": [
         "Planning a new space or system",
@@ -967,8 +1105,8 @@
       "slug": "humidifier-installation",
       "name": "Humidifier Installation",
       "category": "Indoor Air Quality",
-      "image": "heating.webp",
-      "alt": "Mechanical heating system pipes and valves",
+      "image": "humidifier-mist.webp",
+      "alt": "A white humidifier emits mist on a wooden desk",
       "summary": "Review dry-air concerns, system compatibility and water supply and maintenance needs.",
       "signs": [
         "Planning a new space or system",
@@ -986,8 +1124,8 @@
       "slug": "ventilation-improvement",
       "name": "Ventilation Improvement",
       "category": "Indoor Air Quality",
-      "image": "ventilation.webp",
-      "alt": "Roof ventilation duct",
+      "image": "roof-vent-detail.webp",
+      "alt": "Metal roof with a ventilation vent",
       "summary": "Assess stale-air concerns, air exchange, exhaust and outside-air needs.",
       "signs": [
         "Comfort or air distribution concerns",
@@ -1005,8 +1143,8 @@
       "slug": "uv-air-treatment-systems",
       "name": "UV Air Treatment Systems",
       "category": "Indoor Air Quality",
-      "image": "commercial.webp",
-      "alt": "Suspended commercial HVAC unit",
+      "image": "service-uv-air-treatment-systems.webp",
+      "alt": "A closed professional air treatment HVAC cabinet with indicative UV-C system components safely enclosed, no exposed light or text",
       "summary": "Review optional UV air-treatment compatibility, placement and qualified installation requirements.",
       "signs": [
         "Comfort or air distribution concerns",
@@ -1043,8 +1181,8 @@
       "slug": "air-duct-cleaning",
       "name": "Air Duct Cleaning",
       "category": "Indoor Air Quality",
-      "image": "ductwork.webp",
-      "alt": "Commercial HVAC ductwork and air vent",
+      "image": "service-air-duct-cleaning.webp",
+      "alt": "A technician inspecting and cleaning HVAC ductwork using a professional vacuum hose in a clean work area",
       "summary": "Discuss whether documented duct conditions warrant cleaning and confirm availability first.",
       "signs": [
         "Comfort or air distribution concerns",
@@ -1081,8 +1219,8 @@
       "slug": "hvac-troubleshooting",
       "name": "HVAC Troubleshooting",
       "category": "Additional Services",
-      "image": "technician.webp",
-      "alt": "Technician working on an outdoor air conditioning unit",
+      "image": "aging-rooftop-ac.webp",
+      "alt": "Old air conditioner unit on a building rooftop",
       "summary": "Identify reported faults and prepare an appropriate professional diagnostic visit.",
       "signs": [
         "The system is not operating as expected",
@@ -1100,8 +1238,8 @@
       "slug": "hvac-system-inspection",
       "name": "HVAC System Inspection",
       "category": "Additional Services",
-      "image": "technician.webp",
-      "alt": "Technician working on an outdoor air conditioning unit",
+      "image": "wall-ac-inspection.webp",
+      "alt": "Air conditioning unit mounted on a white wall",
       "summary": "Review visible equipment condition, controls and operating performance with a qualified technician.",
       "signs": [
         "Seasonal service is due",
@@ -1119,8 +1257,8 @@
       "slug": "preventive-hvac-maintenance",
       "name": "Preventive HVAC Maintenance",
       "category": "Additional Services",
-      "image": "fans.webp",
-      "alt": "Industrial rooftop cooling fans",
+      "image": "city-roof-ventilation.webp",
+      "alt": "Rooftop industrial ventilation units with city buildings in background",
       "summary": "Build a care schedule around seasonal operating demands and system condition.",
       "signs": [
         "Seasonal service is due",
@@ -1138,8 +1276,8 @@
       "slug": "emergency-hvac-repair",
       "name": "Emergency HVAC Repair",
       "category": "Additional Services",
-      "image": "technician.webp",
-      "alt": "Technician working on an outdoor air conditioning unit",
+      "image": "service-emergency-hvac-repair.webp",
+      "alt": "HVAC repair technician arriving with a tool bag beside residential outdoor HVAC equipment at dusk",
       "summary": "Discuss urgent loss of heating or cooling; emergency response availability is not yet confirmed.",
       "signs": [
         "The system is not operating as expected",
@@ -1157,8 +1295,8 @@
       "slug": "hvac-energy-efficiency-assessment",
       "name": "HVAC Energy Efficiency Assessment",
       "category": "Additional Services",
-      "image": "thermostat.webp",
-      "alt": "Wall-mounted thermostat dial",
+      "image": "smart-home-control.webp",
+      "alt": "Modern smart home control panel on white wall",
       "summary": "Review comfort patterns, equipment condition and energy-use context without promising savings.",
       "signs": [
         "Comfort or air distribution concerns",
@@ -1176,8 +1314,8 @@
       "slug": "hvac-system-optimization",
       "name": "HVAC System Optimization",
       "category": "Additional Services",
-      "image": "commercial.webp",
-      "alt": "Suspended commercial HVAC unit",
+      "image": "industrial-equipment-interior.webp",
+      "alt": "Industrial interior with large machinery and pipes",
       "summary": "Discuss controls, airflow and operating patterns that may affect system performance.",
       "signs": [
         "Comfort or air distribution concerns",
@@ -1195,8 +1333,8 @@
       "slug": "ductwork-installation",
       "name": "Ductwork Installation",
       "category": "Additional Services",
-      "image": "ductwork.webp",
-      "alt": "Commercial HVAC ductwork and air vent",
+      "image": "service-ductwork-installation.webp",
+      "alt": "HVAC installation professional attaching clean insulated sheet metal air duct sections in an unfinished mechanical ceiling",
       "summary": "Plan air distribution pathways, sizing, sealing and accessibility for qualified installation.",
       "signs": [
         "Planning a new space or system",
@@ -1214,8 +1352,8 @@
       "slug": "ductwork-repair",
       "name": "Ductwork Repair",
       "category": "Additional Services",
-      "image": "ventilation.webp",
-      "alt": "Roof ventilation duct",
+      "image": "service-ductwork-repair.webp",
+      "alt": "Professional HVAC technician examining a damaged metallic ventilation duct connection in a utility space",
       "summary": "Investigate accessible duct damage, leakage symptoms or disconnected air distribution paths.",
       "signs": [
         "The system is not operating as expected",
@@ -1233,8 +1371,8 @@
       "slug": "ductwork-replacement",
       "name": "Ductwork Replacement",
       "category": "Additional Services",
-      "image": "ductwork.webp",
-      "alt": "Commercial HVAC ductwork and air vent",
+      "image": "industrial-duct-structures.webp",
+      "alt": "Industrial complex with large metal pipes and structures",
       "summary": "Evaluate aging or unsuitable duct sections and coordinate an appropriate replacement scope.",
       "signs": [
         "Equipment is aging or frequently fails",
@@ -1252,8 +1390,8 @@
       "slug": "refrigerant-leak-diagnosis-and-repair",
       "name": "Refrigerant Leak Diagnosis and Repair",
       "category": "Additional Services",
-      "image": "technician.webp",
-      "alt": "Technician working on an outdoor air conditioning unit",
+      "image": "service-refrigerant-leak-diagnosis-and-repair.webp",
+      "alt": "HVAC service technician using a handheld refrigerant leak detector beside a modern outdoor air conditioning condenser",
       "summary": "Arrange licensed or appropriately qualified leak diagnosis and repair; refrigerant work is not a DIY task.",
       "signs": [
         "The system is not operating as expected",
@@ -1271,8 +1409,8 @@
       "slug": "hvac-controls-and-automation",
       "name": "HVAC Controls and Automation",
       "category": "Additional Services",
-      "image": "thermostat.webp",
-      "alt": "Wall-mounted thermostat dial",
+      "image": "thermostat-adjustment.webp",
+      "alt": "Hand adjusting a digital thermostat display",
       "summary": "Review controller compatibility, zone management, schedules and building automation needs.",
       "signs": [
         "Comfort or air distribution concerns",
@@ -1290,8 +1428,8 @@
       "slug": "seasonal-hvac-tune-ups",
       "name": "Seasonal HVAC Tune-Ups",
       "category": "Additional Services",
-      "image": "heat-pump.webp",
-      "alt": "Outdoor heat pump beside a brick home",
+      "image": "outdoor-wall-ac.webp",
+      "alt": "An outdoor air conditioning unit mounted on a wall",
       "summary": "Plan pre-season performance checks for heating and cooling equipment.",
       "signs": [
         "Seasonal service is due",
@@ -1366,7 +1504,7 @@
       "slug": "residential-cooling-upgrade",
       "title": "Residential cooling upgrade",
       "category": "Residential",
-      "image": "ac.webp",
+      "image": "dual-outdoor-unit.webp",
       "service": "air-conditioning-replacement",
       "summary": "A sample scope for replacing an aging outdoor and indoor cooling system."
     },
@@ -1374,7 +1512,7 @@
       "slug": "commercial-system-installation",
       "title": "Commercial system installation",
       "category": "Commercial",
-      "image": "commercial.webp",
+      "image": "roof-cooling-units.webp",
       "service": "commercial-hvac-installation",
       "summary": "A sample plan coordinating equipment selection, access, building use and startup."
     },
@@ -1382,7 +1520,7 @@
       "slug": "ductless-zone-comfort",
       "title": "Ductless zone comfort",
       "category": "Residential",
-      "image": "mini-split.webp",
+      "image": "wall-ac-inspection.webp",
       "service": "ductless-mini-split-installation",
       "summary": "A sample retrofit providing a configurable zoned comfort option."
     },
@@ -1390,7 +1528,7 @@
       "slug": "rooftop-equipment-assessment",
       "title": "Rooftop equipment assessment",
       "category": "Commercial",
-      "image": "rooftop.webp",
+      "image": "commercial-roof-units.webp",
       "service": "rooftop-hvac-units",
       "summary": "A sample rooftop equipment review focused on access, condition and service planning."
     },
@@ -1398,7 +1536,7 @@
       "slug": "heat-pump-replacement",
       "title": "Heat pump replacement",
       "category": "Residential",
-      "image": "heat-pump.webp",
+      "image": "home.webp",
       "service": "heat-pump-installation",
       "summary": "An example heating and cooling upgrade for a property."
     },
@@ -1406,7 +1544,7 @@
       "slug": "ventilation-improvement",
       "title": "Ventilation improvement",
       "category": "Commercial",
-      "image": "ventilation.webp",
+      "image": "city-roof-ventilation.webp",
       "service": "commercial-ventilation",
       "summary": "Illustrative ventilation equipment planning and airflow review."
     },
@@ -1414,7 +1552,7 @@
       "slug": "indoor-air-quality-review",
       "title": "Indoor air quality review",
       "category": "Residential",
-      "image": "air-quality.webp",
+      "image": "home-air-purifier.webp",
       "service": "indoor-air-quality-assessment",
       "summary": "A sample project assessing comfort, filtration and humidity concerns."
     },
@@ -1422,7 +1560,7 @@
       "slug": "mechanical-heating-upgrade",
       "title": "Mechanical heating upgrade",
       "category": "Commercial",
-      "image": "heating.webp",
+      "image": "mechanical-room-pipes.webp",
       "service": "commercial-heating-systems",
       "summary": "A sample scope with heating equipment and mechanical room considerations."
     },
@@ -1430,7 +1568,7 @@
       "slug": "comfort-controls-upgrade",
       "title": "Comfort controls upgrade",
       "category": "Residential",
-      "image": "thermostat.webp",
+      "image": "smart-home-control.webp",
       "service": "smart-thermostat-installation",
       "summary": "A sample thermostat and equipment compatibility review."
     }
@@ -1438,22 +1576,22 @@
   "teamRoles": [
     {
       "title": "Installation Specialist",
-      "image": "images/heat-pump.webp",
-      "alt": "Outdoor heat pump beside a brick home",
+      "image": "images/service-heating-system-installation.webp",
+      "alt": "New residential central heating furnace being installed in a neat utility room, clearly visible HVAC unit and technician",
       "summary": "System selection and installation planning.",
       "description": "A verified profile can introduce installed equipment experience, qualifications and commissioning responsibilities."
     },
     {
       "title": "Service Technician",
-      "image": "images/technician.webp",
-      "alt": "Technician working on an outdoor air conditioning unit",
+      "image": "images/service-refrigerant-leak-diagnosis-and-repair.webp",
+      "alt": "HVAC service technician using a handheld refrigerant leak detector beside a modern outdoor air conditioning condenser",
       "summary": "Diagnostics and repair support.",
       "description": "A verified profile can highlight service experience, relevant qualifications and diagnostic responsibilities."
     },
     {
       "title": "Maintenance Coordinator",
-      "image": "images/thermostat.webp",
-      "alt": "Wall-mounted thermostat dial",
+      "image": "images/service-commercial-preventive-maintenance.webp",
+      "alt": "Professional commercial preventive maintenance inspection of HVAC air handler in a clean mechanical room",
       "summary": "Seasonal care and appointment coordination.",
       "description": "A verified profile can explain preventive service planning and approved customer communication responsibilities."
     }
@@ -1525,8 +1663,8 @@
       "slug": "preparing-for-an-hvac-service-visit",
       "title": "Preparing for an HVAC service visit",
       "category": "Maintenance",
-      "image": "technician.webp",
-      "alt": "Technician working on an outdoor air conditioning unit",
+      "image": "service-air-conditioning-maintenance.webp",
+      "alt": "Technician carefully inspecting an outdoor residential air conditioning condenser with appropriate service tools",
       "summary": "Gather system details and explain the signs you have noticed.",
       "sections": [
         [
@@ -1543,8 +1681,8 @@
       "slug": "when-to-consider-an-ac-replacement",
       "title": "When to consider an AC replacement",
       "category": "Cooling",
-      "image": "ac.webp",
-      "alt": "Air conditioning condenser in sunlight",
+      "image": "shaded-ac-unit.webp",
+      "alt": "Air conditioning unit on grey wall",
       "summary": "Compare equipment condition and comfort priorities before making a decision.",
       "sections": [
         [
@@ -1561,8 +1699,8 @@
       "slug": "understanding-heat-pump-options",
       "title": "Understanding heat pump options",
       "category": "Heating",
-      "image": "heat-pump.webp",
-      "alt": "Outdoor heat pump beside a brick home",
+      "image": "service-heat-pump-repair.webp",
+      "alt": "HVAC technician servicing a residential outdoor heat pump in daylight",
       "summary": "Consider building needs when exploring heat pump heating and cooling.",
       "sections": [
         [
@@ -1579,8 +1717,8 @@
       "slug": "a-seasonal-maintenance-checklist",
       "title": "A seasonal maintenance checklist",
       "category": "Maintenance",
-      "image": "fans.webp",
-      "alt": "Industrial rooftop cooling fans",
+      "image": "service-heating-system-maintenance.webp",
+      "alt": "Professional inspecting a residential boiler and its visible pipes in a clean utility room",
       "summary": "Plan professional inspection before periods of heavy use.",
       "sections": [
         [
@@ -1597,8 +1735,8 @@
       "slug": "questions-to-ask-about-smart-thermostats",
       "title": "Questions to ask about smart thermostats",
       "category": "Controls",
-      "image": "thermostat.webp",
-      "alt": "Wall-mounted thermostat dial",
+      "image": "thermostat-adjustment.webp",
+      "alt": "Hand adjusting a digital thermostat display",
       "summary": "Discuss compatibility, scheduling and control features.",
       "sections": [
         [
@@ -1615,8 +1753,8 @@
       "slug": "ductless-cooling-for-specific-rooms",
       "title": "Ductless cooling for specific rooms",
       "category": "Cooling",
-      "image": "mini-split.webp",
-      "alt": "Mini-split outdoor unit mounted outside a home",
+      "image": "service-ductless-mini-split-maintenance.webp",
+      "alt": "Technician cleaning the filter of a wall-mounted ductless mini-split indoor unit in a modern room",
       "summary": "Learn how zoned systems can be considered for individual spaces.",
       "sections": [
         [
@@ -1633,8 +1771,8 @@
       "slug": "understanding-commercial-rooftop-equipment",
       "title": "Understanding commercial rooftop equipment",
       "category": "Commercial",
-      "image": "rooftop.webp",
-      "alt": "Rooftop ventilation equipment",
+      "image": "industrial-cooling-towers.webp",
+      "alt": "Industrial cooling towers on a rooftop",
       "summary": "Consider service access and operating schedules in commercial buildings.",
       "sections": [
         [
@@ -1651,8 +1789,8 @@
       "slug": "indoor-air-quality-starting-points",
       "title": "Indoor air quality starting points",
       "category": "Air quality",
-      "image": "air-quality.webp",
-      "alt": "Illustrative air purifier",
+      "image": "home-air-purifier.webp",
+      "alt": "A plant in a pot next to an air purifier",
       "summary": "Identify filtration, humidity and ventilation concerns.",
       "sections": [
         [
@@ -1669,8 +1807,8 @@
       "slug": "why-airflow-matters",
       "title": "Why airflow matters",
       "category": "Ventilation",
-      "image": "ductwork.webp",
-      "alt": "Commercial HVAC ductwork and air vent",
+      "image": "roof-vent-detail.webp",
+      "alt": "Metal roof with a ventilation vent",
       "summary": "Learn how air distribution and comfort are related.",
       "sections": [
         [
@@ -1687,8 +1825,8 @@
       "slug": "planning-an-hvac-service-schedule",
       "title": "Planning an HVAC service schedule",
       "category": "Commercial",
-      "image": "commercial.webp",
-      "alt": "Suspended commercial HVAC unit",
+      "image": "service-air-conditioning-maintenance.webp",
+      "alt": "Technician carefully inspecting an outdoor residential air conditioning condenser with appropriate service tools",
       "summary": "Coordinate routine maintenance around building needs.",
       "sections": [
         [
@@ -1705,8 +1843,8 @@
       "slug": "heating-season-preparation",
       "title": "Heating season preparation",
       "category": "Heating",
-      "image": "heating.webp",
-      "alt": "Mechanical heating system pipes and valves",
+      "image": "service-heating-system-maintenance.webp",
+      "alt": "Professional inspecting a residential boiler and its visible pipes in a clean utility room",
       "summary": "Identify questions to discuss before colder weather.",
       "sections": [
         [
@@ -1723,8 +1861,8 @@
       "slug": "choosing-the-right-hvac-service",
       "title": "Choosing the right HVAC service",
       "category": "Guidance",
-      "image": "home.webp",
-      "alt": "Outdoor heat pump units at a residence",
+      "image": "industrial-equipment-interior.webp",
+      "alt": "Industrial interior with large machinery and pipes",
       "summary": "Prepare questions about service scope, qualifications and next steps.",
       "sections": [
         [
@@ -1763,5 +1901,127 @@
     "faq",
     "plans",
     "areas"
+  ],
+  "generatedImageSources": [
+    {
+      "image": "images/service-air-conditioning-maintenance.webp",
+      "alt": "Technician carefully inspecting an outdoor residential air conditioning condenser with appropriate service tools",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-heating-system-installation.webp",
+      "alt": "New residential central heating furnace being installed in a neat utility room, clearly visible HVAC unit and technician",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-heating-system-repair.webp",
+      "alt": "Expert technician diagnosing a residential heating system in an organized utility room with a handheld diagnostic meter",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-heating-system-replacement.webp",
+      "alt": "Modern replacement residential heating equipment, a new sleek furnace in a bright clean mechanical space",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-heating-system-maintenance.webp",
+      "alt": "Professional inspecting a residential boiler and its visible pipes in a clean utility room",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-furnace-installation.webp",
+      "alt": "Brand-new residential forced-air furnace with sheet metal connection being checked during installation",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-furnace-repair.webp",
+      "alt": "Technician inspecting the inside of a residential furnace with access panel open, clean utility room",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-furnace-maintenance.webp",
+      "alt": "Technician replacing a furnace air filter in a neat residential equipment closet",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-heat-pump-repair.webp",
+      "alt": "HVAC technician servicing a residential outdoor heat pump in daylight",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-ductless-mini-split-maintenance.webp",
+      "alt": "Technician cleaning the filter of a wall-mounted ductless mini-split indoor unit in a modern room",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-commercial-hvac-repair.webp",
+      "alt": "Commercial HVAC technician inspecting a large rooftop air handling unit in a professional work environment",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-hvac-system-design-and-planning.webp",
+      "alt": "HVAC planning consultation: two professionals reviewing HVAC building mechanical plans on a tablet and paper in a clean engineering office",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-indoor-air-quality-assessment.webp",
+      "alt": "Technician evaluating indoor air quality with a handheld measurement instrument in a bright contemporary living room",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-air-filtration-installation.webp",
+      "alt": "Close-up of a qualified technician fitting a large pleated HVAC air filter into an air handler",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-hepa-filtration-solutions.webp",
+      "alt": "Clean HEPA filter cartridge and pleated filtration media at close range beside an air purification unit",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-dehumidifier-installation.webp",
+      "alt": "A modern dehumidifier installed in a tidy residential utility space with clean walls",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-commercial-hvac-diagnostics.webp",
+      "alt": "Commercial HVAC technician reviewing a building automation diagnostic control panel",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-commercial-preventive-maintenance.webp",
+      "alt": "Professional commercial preventive maintenance inspection of HVAC air handler in a clean mechanical room",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-uv-air-treatment-systems.webp",
+      "alt": "A closed professional air treatment HVAC cabinet with indicative UV-C system components safely enclosed, no exposed light or text",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-air-duct-cleaning.webp",
+      "alt": "A technician inspecting and cleaning HVAC ductwork using a professional vacuum hose in a clean work area",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-emergency-hvac-repair.webp",
+      "alt": "HVAC repair technician arriving with a tool bag beside residential outdoor HVAC equipment at dusk",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-ductwork-installation.webp",
+      "alt": "HVAC installation professional attaching clean insulated sheet metal air duct sections in an unfinished mechanical ceiling",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-ductwork-repair.webp",
+      "alt": "Professional HVAC technician examining a damaged metallic ventilation duct connection in a utility space",
+      "credit": "OpenAI image generation, illustrative scene"
+    },
+    {
+      "image": "images/service-refrigerant-leak-diagnosis-and-repair.webp",
+      "alt": "HVAC service technician using a handheld refrigerant leak detector beside a modern outdoor air conditioning condenser",
+      "credit": "OpenAI image generation, illustrative scene"
+    }
   ]
 }

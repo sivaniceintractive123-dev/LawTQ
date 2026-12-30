@@ -269,5 +269,779 @@
       }
     ],
     "source": "AI-generated illustrative HVAC technician scene, OpenAI image generation"
+  },
+  "images/roof-cooling-units.webp": {
+    "width": 1600,
+    "height": 1067,
+    "variants": [
+      {
+        "file": "images/roof-cooling-units-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/roof-cooling-units-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/roof-cooling-units.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "images/industrial-cooling-towers.webp": {
+    "width": 1350,
+    "height": 1800,
+    "variants": [
+      {
+        "file": "images/industrial-cooling-towers-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/industrial-cooling-towers-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/industrial-cooling-towers.webp",
+        "width": 1350
+      }
+    ]
+  },
+  "images/city-roof-ventilation.webp": {
+    "width": 1600,
+    "height": 1067,
+    "variants": [
+      {
+        "file": "images/city-roof-ventilation-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/city-roof-ventilation-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/city-roof-ventilation.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "images/building-rooftop-ac.webp": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      {
+        "file": "images/building-rooftop-ac-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/building-rooftop-ac-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/building-rooftop-ac.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "images/roof-vent-detail.webp": {
+    "width": 1600,
+    "height": 1067,
+    "variants": [
+      {
+        "file": "images/roof-vent-detail-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/roof-vent-detail-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/roof-vent-detail.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "images/aging-rooftop-ac.webp": {
+    "width": 1200,
+    "height": 1800,
+    "variants": [
+      {
+        "file": "images/aging-rooftop-ac-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/aging-rooftop-ac-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/aging-rooftop-ac.webp",
+        "width": 1200
+      }
+    ]
+  },
+  "images/commercial-roof-units.webp": {
+    "width": 1600,
+    "height": 1200,
+    "variants": [
+      {
+        "file": "images/commercial-roof-units-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/commercial-roof-units-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/commercial-roof-units.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "images/wall-ac-inspection.webp": {
+    "width": 1200,
+    "height": 1800,
+    "variants": [
+      {
+        "file": "images/wall-ac-inspection-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/wall-ac-inspection-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/wall-ac-inspection.webp",
+        "width": 1200
+      }
+    ]
+  },
+  "images/humidifier-mist.webp": {
+    "width": 1200,
+    "height": 1800,
+    "variants": [
+      {
+        "file": "images/humidifier-mist-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/humidifier-mist-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/humidifier-mist.webp",
+        "width": 1200
+      }
+    ]
+  },
+  "images/digital-thermostat.webp": {
+    "width": 1600,
+    "height": 1067,
+    "variants": [
+      {
+        "file": "images/digital-thermostat-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/digital-thermostat-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/digital-thermostat.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "images/compact-humidifier.webp": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "file": "images/compact-humidifier-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/compact-humidifier-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/compact-humidifier.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "images/portable-air-conditioner.webp": {
+    "width": 1200,
+    "height": 1800,
+    "variants": [
+      {
+        "file": "images/portable-air-conditioner-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/portable-air-conditioner-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/portable-air-conditioner.webp",
+        "width": 1200
+      }
+    ]
+  },
+  "images/home-air-purifier.webp": {
+    "width": 1200,
+    "height": 1800,
+    "variants": [
+      {
+        "file": "images/home-air-purifier-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/home-air-purifier-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/home-air-purifier.webp",
+        "width": 1200
+      }
+    ]
+  },
+  "images/dual-outdoor-unit.webp": {
+    "width": 1200,
+    "height": 1800,
+    "variants": [
+      {
+        "file": "images/dual-outdoor-unit-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/dual-outdoor-unit-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/dual-outdoor-unit.webp",
+        "width": 1200
+      }
+    ]
+  },
+  "images/shaded-ac-unit.webp": {
+    "width": 1600,
+    "height": 1600,
+    "variants": [
+      {
+        "file": "images/shaded-ac-unit-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/shaded-ac-unit-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/shaded-ac-unit.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "images/exterior-condenser.webp": {
+    "width": 1600,
+    "height": 1067,
+    "variants": [
+      {
+        "file": "images/exterior-condenser-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/exterior-condenser-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/exterior-condenser.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "images/industrial-equipment-interior.webp": {
+    "width": 1600,
+    "height": 1067,
+    "variants": [
+      {
+        "file": "images/industrial-equipment-interior-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/industrial-equipment-interior-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/industrial-equipment-interior.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "images/outdoor-wall-ac.webp": {
+    "width": 1198,
+    "height": 1800,
+    "variants": [
+      {
+        "file": "images/outdoor-wall-ac-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/outdoor-wall-ac-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/outdoor-wall-ac.webp",
+        "width": 1198
+      }
+    ]
+  },
+  "images/industrial-duct-structures.webp": {
+    "width": 1600,
+    "height": 1067,
+    "variants": [
+      {
+        "file": "images/industrial-duct-structures-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/industrial-duct-structures-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/industrial-duct-structures.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "images/smart-home-control.webp": {
+    "width": 1600,
+    "height": 1067,
+    "variants": [
+      {
+        "file": "images/smart-home-control-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/smart-home-control-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/smart-home-control.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "images/mechanical-room-pipes.webp": {
+    "width": 1600,
+    "height": 1068,
+    "variants": [
+      {
+        "file": "images/mechanical-room-pipes-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/mechanical-room-pipes-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/mechanical-room-pipes.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "images/thermostat-adjustment.webp": {
+    "width": 1600,
+    "height": 1067,
+    "variants": [
+      {
+        "file": "images/thermostat-adjustment-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/thermostat-adjustment-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/thermostat-adjustment.webp",
+        "width": 1600
+      }
+    ]
+  },
+  "images/mechanical-valves.webp": {
+    "width": 1200,
+    "height": 1800,
+    "variants": [
+      {
+        "file": "images/mechanical-valves-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/mechanical-valves-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/mechanical-valves.webp",
+        "width": 1200
+      }
+    ]
+  },
+  "images/service-air-conditioning-maintenance.webp": {
+    "width": 833,
+    "height": 467,
+    "variants": [
+      {
+        "file": "images/service-air-conditioning-maintenance-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-air-conditioning-maintenance.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-heating-system-installation.webp": {
+    "width": 833,
+    "height": 467,
+    "variants": [
+      {
+        "file": "images/service-heating-system-installation-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-heating-system-installation.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-heating-system-repair.webp": {
+    "width": 833,
+    "height": 468,
+    "variants": [
+      {
+        "file": "images/service-heating-system-repair-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-heating-system-repair.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-heating-system-replacement.webp": {
+    "width": 833,
+    "height": 468,
+    "variants": [
+      {
+        "file": "images/service-heating-system-replacement-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-heating-system-replacement.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-heating-system-maintenance.webp": {
+    "width": 833,
+    "height": 467,
+    "variants": [
+      {
+        "file": "images/service-heating-system-maintenance-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-heating-system-maintenance.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-furnace-installation.webp": {
+    "width": 833,
+    "height": 467,
+    "variants": [
+      {
+        "file": "images/service-furnace-installation-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-furnace-installation.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-furnace-repair.webp": {
+    "width": 833,
+    "height": 468,
+    "variants": [
+      {
+        "file": "images/service-furnace-repair-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-furnace-repair.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-furnace-maintenance.webp": {
+    "width": 833,
+    "height": 468,
+    "variants": [
+      {
+        "file": "images/service-furnace-maintenance-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-furnace-maintenance.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-heat-pump-repair.webp": {
+    "width": 833,
+    "height": 467,
+    "variants": [
+      {
+        "file": "images/service-heat-pump-repair-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-heat-pump-repair.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-ductless-mini-split-maintenance.webp": {
+    "width": 833,
+    "height": 467,
+    "variants": [
+      {
+        "file": "images/service-ductless-mini-split-maintenance-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-ductless-mini-split-maintenance.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-commercial-hvac-repair.webp": {
+    "width": 833,
+    "height": 468,
+    "variants": [
+      {
+        "file": "images/service-commercial-hvac-repair-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-commercial-hvac-repair.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-hvac-system-design-and-planning.webp": {
+    "width": 833,
+    "height": 468,
+    "variants": [
+      {
+        "file": "images/service-hvac-system-design-and-planning-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-hvac-system-design-and-planning.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-indoor-air-quality-assessment.webp": {
+    "width": 833,
+    "height": 467,
+    "variants": [
+      {
+        "file": "images/service-indoor-air-quality-assessment-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-indoor-air-quality-assessment.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-air-filtration-installation.webp": {
+    "width": 833,
+    "height": 467,
+    "variants": [
+      {
+        "file": "images/service-air-filtration-installation-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-air-filtration-installation.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-hepa-filtration-solutions.webp": {
+    "width": 833,
+    "height": 468,
+    "variants": [
+      {
+        "file": "images/service-hepa-filtration-solutions-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-hepa-filtration-solutions.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-dehumidifier-installation.webp": {
+    "width": 833,
+    "height": 468,
+    "variants": [
+      {
+        "file": "images/service-dehumidifier-installation-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-dehumidifier-installation.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-commercial-hvac-diagnostics.webp": {
+    "width": 833,
+    "height": 467,
+    "variants": [
+      {
+        "file": "images/service-commercial-hvac-diagnostics-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-commercial-hvac-diagnostics.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-commercial-preventive-maintenance.webp": {
+    "width": 833,
+    "height": 467,
+    "variants": [
+      {
+        "file": "images/service-commercial-preventive-maintenance-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-commercial-preventive-maintenance.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-uv-air-treatment-systems.webp": {
+    "width": 833,
+    "height": 468,
+    "variants": [
+      {
+        "file": "images/service-uv-air-treatment-systems-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-uv-air-treatment-systems.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-air-duct-cleaning.webp": {
+    "width": 833,
+    "height": 468,
+    "variants": [
+      {
+        "file": "images/service-air-duct-cleaning-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-air-duct-cleaning.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-emergency-hvac-repair.webp": {
+    "width": 833,
+    "height": 467,
+    "variants": [
+      {
+        "file": "images/service-emergency-hvac-repair-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-emergency-hvac-repair.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-ductwork-installation.webp": {
+    "width": 833,
+    "height": 467,
+    "variants": [
+      {
+        "file": "images/service-ductwork-installation-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-ductwork-installation.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-ductwork-repair.webp": {
+    "width": 833,
+    "height": 468,
+    "variants": [
+      {
+        "file": "images/service-ductwork-repair-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-ductwork-repair.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
+  },
+  "images/service-refrigerant-leak-diagnosis-and-repair.webp": {
+    "width": 833,
+    "height": 468,
+    "variants": [
+      {
+        "file": "images/service-refrigerant-leak-diagnosis-and-repair-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/service-refrigerant-leak-diagnosis-and-repair.webp",
+        "width": 833
+      }
+    ],
+    "source": "AI-generated illustrative scene"
   }
 }
