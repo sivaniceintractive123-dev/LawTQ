@@ -47,11 +47,37 @@ document.querySelectorAll('[data-carousel]').forEach(carousel=>{
 // Geometric carousel and centered principle deck. Same original vanilla-JS design system.
 (()=>{
  const format=n=>String(n).padStart(2,'0');
- document.querySelectorAll('[data-diamond]').forEach(group=>{
-  const buttons=[...group.querySelectorAll('[data-diamond-button]')], panels=[...group.querySelectorAll('[data-diamond-panel]')], status=group.querySelector('[data-diamond-status]');let active=0;
-  function show(n){active=(n+buttons.length)%buttons.length;buttons.forEach((b,i)=>{let off=(i-active+buttons.length)%buttons.length;if(off>Math.floor(buttons.length/2))off-=buttons.length;b.dataset.slot=off;b.setAttribute('aria-pressed',String(i===active));const visibleSlots=matchMedia('(max-width:768px)').matches?1:2;b.tabIndex=Math.abs(off)>visibleSlots?-1:0;b.setAttribute('aria-hidden',String(Math.abs(off)>visibleSlots));panels[i].hidden=i!==active});status.textContent=format(active+1)+' / '+format(buttons.length)}
-  buttons.forEach((b,i)=>b.addEventListener('click',()=>show(i)));
-  group.querySelector('[data-diamond-prev]').addEventListener('click',()=>show(active-1));group.querySelector('[data-diamond-next]').addEventListener('click',()=>show(active+1));group.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(active+(e.key==='ArrowRight'?1:-1))}});window.addEventListener('resize',()=>show(active));show(0);
+ document.querySelectorAll('[data-service-carousel]').forEach(group=>{
+  const cards=[...group.querySelectorAll('[data-service-card]')],dots=[...group.querySelectorAll('[data-service-dot]')],status=group.querySelector('[data-service-count]'),track=group.querySelector('[data-service-track]');
+  if(!cards.length)return;let active=0,start=null;
+  const compact=matchMedia('(max-width: 940px)');
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+  function show(n,direction=1,initial=false){
+   active=(n+cards.length)%cards.length;
+   cards.forEach((card,i)=>{
+    const offset=(i-active+cards.length)%cards.length, selected=offset===0;
+    card.dataset.serviceSlot=offset;card.hidden=offset>2;
+    card.querySelector('.service-carousel-detail').hidden=!selected;
+    const select=card.querySelector('[data-service-select]');select.hidden=selected;
+    select.tabIndex=selected||offset>2||(compact.matches&&offset>0)?-1:0;
+    card.setAttribute('aria-hidden',String(offset>2||(compact.matches&&offset>0)));
+    dots[i].setAttribute('aria-pressed',String(selected));
+   });
+   status.textContent=format(active+1)+' / '+format(cards.length);
+   if(!initial&&!reduced.matches&&track.animate){
+    track.getAnimations().forEach(animation=>animation.cancel());
+    track.animate([{opacity:.72,transform:'translateX('+direction*18+'px)'},{opacity:1,transform:'translateX(0)'}],{duration:520,easing:'cubic-bezier(.22,.7,.2,1)'});
+   }
+  }
+  group.querySelector('[data-service-prev]').addEventListener('click',()=>show(active-1,-1));
+  group.querySelector('[data-service-next]').addEventListener('click',()=>show(active+1));
+  dots.forEach((dot,i)=>dot.addEventListener('click',()=>show(i,i<active?-1:1)));
+  cards.forEach((card,i)=>card.querySelector('[data-service-select]').addEventListener('click',()=>{show(i);group.querySelector('[data-service-next]').focus({preventScroll:true})}));
+  group.addEventListener('keydown',event=>{if(event.key==='ArrowLeft'||event.key==='ArrowRight'){event.preventDefault();const d=event.key==='ArrowRight'?1:-1;show(active+d,d)}});
+  track.addEventListener('touchstart',e=>{start={x:e.touches[0].clientX,y:e.touches[0].clientY}},{passive:true});
+  track.addEventListener('touchend',e=>{if(!start)return;const dx=e.changedTouches[0].clientX-start.x,dy=e.changedTouches[0].clientY-start.y;start=null;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.4){const d=dx<0?1:-1;show(active+d,d)}},{passive:true});
+  track.addEventListener('touchcancel',()=>{start=null},{passive:true});
+  compact.addEventListener?.('change',()=>show(active,1,true));show(0,1,true);
  });
  document.querySelectorAll('[data-quote-deck]').forEach(deck=>{
   const cards=[...deck.querySelectorAll('[data-quote-card]')],status=deck.querySelector('[data-quote-position]');let active=0;
@@ -107,7 +133,7 @@ document.querySelectorAll('[data-carousel]').forEach(carousel=>{
 // fixed left/top independently of CSS scaling, so hover enlargement cannot shift the center.
 (()=>{
  const enabled=matchMedia('(min-width: 1025px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
- const selectors='.hvac-stat-card,.hvac-collage-stat,.hvac-collage-caption,.about-editorial-note,.audience-editorial-card,.hvac-focus-card,.hvac-case-card,.hvac-review-card,.hvac-blog-feature,.blog-index-card,.service-card,.directory-profile,.team-editorial-profile,.sidebar-panel,.hvac-warm .advisory-option,.review-contact-form,.contact-card,.diamond-content';
+ const selectors='.hvac-stat-card,.hvac-collage-stat,.hvac-collage-caption,.about-editorial-note,.audience-editorial-card,.hvac-focus-card,.hvac-case-card,.hvac-review-card,.hvac-blog-feature,.blog-index-card,.service-card,.directory-profile,.team-editorial-profile,.sidebar-panel,.hvac-warm .advisory-option,.review-contact-form,.contact-card,.service-carousel-card';
  let ring=null,dot=null,activeCard=null,raf=0,visible=false,x=0,y=0,tx=0,ty=0,last=0;
  const clearCard=()=>{if(activeCard){activeCard.classList.remove('glass-spotlight-active');activeCard=null}};
  function position(el,a,b){el.style.left=a+'px';el.style.top=b+'px'}
