@@ -1,11 +1,15 @@
 # AeroVale — Heating & Cooling | HVAC website concept
-Original fictional HVAC website for Nice Digitals Templates, adapted from Siva's approved frosted-glass design. The law-firm website is maintained separately.
+Original fictional HVAC website for Nice Digitals Templates, with a frosted-glass design. This repository contains only the HVAC website.
+
+**Live website:** [Open AeroVale HVAC](https://sivaniceintractive123-dev.github.io/LawTQ/).
+
+The GitHub Pages publishing source is `hvac-website` → `/docs`. All source and generated website files remain in this same branch.
 
 ## Run or customize
-- Run `python build.py` to regenerate the 96 HTML pages into `dist/`.
-- Serve the static `dist/` directory with your preferred web host. No framework or server dependency is required.
+- Run `python build.py` to regenerate the 96 HTML pages into `docs/`.
+- Serve the static `docs/` directory with your preferred web host. No framework or server dependency is required.
 - Edit `site-config.json` for the company identity, colors, fonts, contact information, services, plans, stock image credits, team roles, project examples and articles.
-- `dist/css/style.css`, `dist/css/theme.css`, `dist/css/fonts.css` and `dist/js/main.js` are shared across all pages.
+- `docs/css/style.css`, `docs/css/theme.css`, `docs/css/fonts.css` and `docs/js/main.js` are shared across all pages.
 - Khand headings and Inter body; locally optimized WebP images and responsive variants. Source credits and Unsplash License link are presented at image-credits.html.
 - The service catalogue contains all 59 examples from the supplied master HVAC brief. Each service links to its own static detail page; `service-detail.html` is the reusable example.
 - Includes nine sample projects, three plan examples, selectable team roles, 12 blog articles with page navigation, FAQs, service areas, a sample address map and validated contact form.

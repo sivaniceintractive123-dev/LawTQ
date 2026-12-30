@@ -2,7 +2,7 @@ from pathlib import Path
 import json,html,re
 from urllib.parse import quote
 ROOT=Path(__file__).parent
-D=ROOT/'dist'
+D=ROOT/'docs'
 cfg=json.loads((ROOT/'site-config.json').read_text())
 image_manifest=json.loads((ROOT/'image-manifest.json').read_text())
 firm=cfg['brand']; initials='A·V'; services=cfg['services']; projects=cfg['projects']; origin=cfg.get('siteOrigin','').rstrip('/')
