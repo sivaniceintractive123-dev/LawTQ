@@ -1,0 +1,20 @@
+/* Generated from site-config.json. Change brand and font here via configuration. */
+:root {
+  --primary-color: #102238;
+  --heading-font: 'Khand', Arial, sans-serif;
+  --body-font: 'Inter', Arial, sans-serif;
+  --website-font: var(--body-font);
+  --accent-color: #91C6E4;
+  --background-color: #ECF3F8;
+  --brand: var(--accent-color);
+  --font: var(--body-font);
+  --brand-dark: #285C82;
+  --brand-light: #B9E4FA;
+  --dark: var(--primary-color);
+  --ink: #11243A;
+  --paper: var(--background-color);
+  --white: #F8FBFE;
+  --muted: #445C71;
+  --line: #A3BBCE80;
+  --tone-0003: #0003; --tone-0004: #0004; --tone-100f1322: #0B182A22; --tone-15151075: #0E203675; --tone-151510dd: #0E2036dd; --tone-151510de: #0E2036de; --tone-16161213: #0D213713; --tone-16161299: #0D213799; --tone-161612ed: #0D2137ed; --tone-17171322: #10223822; --tone-17171380: #10223880; --tone-1717139c: #1022389c; --tone-171713df: #102238df; --tone-171713f0: #102238f0; --tone-171713f5: #102238f5; --tone-1b1b16: #11243A; --tone-1d1b1412: #11243A12; --tone-22221c: #172D46; --tone-282720: #1D3853; --tone-342f25: #274963; --tone-34322b: #233F5A; --tone-383730: #2A4C67; --tone-453a26: #325972; --tone-54462f: #365A79; --tone-a99b80: #92AFC2; --tone-b5a689: #A1B7C9; --tone-b7a887: #A2BACC; --tone-b7ad9560: #AEC3D460; --tone-bba06a0d: #91C6E40d; --tone-bba06a80: #91C6E480; --tone-bbab88: #A2BACB; --tone-cabb9b: #BACFDB; --tone-d0c2a4: #C6D7E4; --tone-d0c7b4: #C9DBE8; --tone-d0c7b5: #CBDCE9; --tone-d2c8b8: #CCDDEA; --tone-d4cbb7: #C6D9E5; --tone-d5ccbb: #D3E2EE; --tone-d6cbb6: #C9DAE7; --tone-d8c9aa: #D3E4EF; --tone-dfd6c4: #D8E5EF; --tone-e0d4be: #D9E7F0; --tone-e5dccd: #E0EAF2; --tone-e6d8b9: #E0EBF4; --tone-e6dac4: #E1ECF5; --tone-e7ddc8: #E5EEF6; --tone-e8ddc9: #DEEAF3; --tone-e9dec3: #E7F0F7; --tone-e9e1d2: #DFEAF3; --tone-eae2d1: #E6EFF6; --tone-f2e7cf: #EAF2F8; --tone-f4ecdc: #ECF3F8; --tone-f4ecde: #ECF3F8; --tone-fdf9ed80: #F8FBFE80; --tone-fff1: #fff1; --tone-fffdf8: #F8FBFE;
+}

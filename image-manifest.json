@@ -1,0 +1,254 @@
+{
+  "images/technician.webp": {
+    "width": 1800,
+    "height": 1200,
+    "variants": [
+      {
+        "file": "images/technician-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/technician-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/technician.webp",
+        "width": 1800
+      }
+    ]
+  },
+  "images/mini-split.webp": {
+    "width": 1440,
+    "height": 960,
+    "variants": [
+      {
+        "file": "images/mini-split-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/mini-split-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/mini-split.webp",
+        "width": 1440
+      }
+    ]
+  },
+  "images/heat-pump.webp": {
+    "width": 1440,
+    "height": 960,
+    "variants": [
+      {
+        "file": "images/heat-pump-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/heat-pump-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/heat-pump.webp",
+        "width": 1440
+      }
+    ]
+  },
+  "images/rooftop.webp": {
+    "width": 1440,
+    "height": 960,
+    "variants": [
+      {
+        "file": "images/rooftop-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/rooftop-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/rooftop.webp",
+        "width": 1440
+      }
+    ]
+  },
+  "images/ac.webp": {
+    "width": 1440,
+    "height": 980,
+    "variants": [
+      {
+        "file": "images/ac-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/ac-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/ac.webp",
+        "width": 1440
+      }
+    ]
+  },
+  "images/ductwork.webp": {
+    "width": 1440,
+    "height": 960,
+    "variants": [
+      {
+        "file": "images/ductwork-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/ductwork-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/ductwork.webp",
+        "width": 1440
+      }
+    ]
+  },
+  "images/air-quality.webp": {
+    "width": 1440,
+    "height": 788,
+    "variants": [
+      {
+        "file": "images/air-quality-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/air-quality-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/air-quality.webp",
+        "width": 1440
+      }
+    ]
+  },
+  "images/heating.webp": {
+    "width": 1130,
+    "height": 1700,
+    "variants": [
+      {
+        "file": "images/heating-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/heating-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/heating.webp",
+        "width": 1130
+      }
+    ]
+  },
+  "images/home.webp": {
+    "width": 1440,
+    "height": 960,
+    "variants": [
+      {
+        "file": "images/home-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/home-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/home.webp",
+        "width": 1440
+      }
+    ]
+  },
+  "images/thermostat.webp": {
+    "width": 1135,
+    "height": 1700,
+    "variants": [
+      {
+        "file": "images/thermostat-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/thermostat-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/thermostat.webp",
+        "width": 1135
+      }
+    ]
+  },
+  "images/commercial.webp": {
+    "width": 1440,
+    "height": 960,
+    "variants": [
+      {
+        "file": "images/commercial-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/commercial-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/commercial.webp",
+        "width": 1440
+      }
+    ]
+  },
+  "images/fans.webp": {
+    "width": 1440,
+    "height": 960,
+    "variants": [
+      {
+        "file": "images/fans-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/fans-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/fans.webp",
+        "width": 1440
+      }
+    ]
+  },
+  "images/ventilation.webp": {
+    "width": 1440,
+    "height": 960,
+    "variants": [
+      {
+        "file": "images/ventilation-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/ventilation-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/ventilation.webp",
+        "width": 1440
+      }
+    ]
+  },
+  "images/interior.webp": {
+    "width": 1275,
+    "height": 1700,
+    "variants": [
+      {
+        "file": "images/interior-480w.webp",
+        "width": 480
+      },
+      {
+        "file": "images/interior-960w.webp",
+        "width": 960
+      },
+      {
+        "file": "images/interior.webp",
+        "width": 1275
+      }
+    ]
+  }
+}

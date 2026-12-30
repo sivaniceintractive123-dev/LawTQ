@@ -1,0 +1,1767 @@
+{
+  "primaryColor": "#102238",
+  "headingFont": "Khand",
+  "font": "Inter",
+  "backgroundColor": "#ECF3F8",
+  "accentColor": "#91C6E4",
+  "themeColors": {
+    "accentText": "#285C82",
+    "accentLight": "#B9E4FA",
+    "ink": "#11243A",
+    "surface": "#F8FBFE",
+    "muted": "#445C71",
+    "border": "#A3BBCE"
+  },
+  "paletteTones": {
+    "--tone-0003": "#0003",
+    "--tone-0004": "#0004",
+    "--tone-100f1322": "#0B182A22",
+    "--tone-15151075": "#0E203675",
+    "--tone-151510dd": "#0E2036dd",
+    "--tone-151510de": "#0E2036de",
+    "--tone-16161213": "#0D213713",
+    "--tone-16161299": "#0D213799",
+    "--tone-161612ed": "#0D2137ed",
+    "--tone-17171322": "#10223822",
+    "--tone-17171380": "#10223880",
+    "--tone-1717139c": "#1022389c",
+    "--tone-171713df": "#102238df",
+    "--tone-171713f0": "#102238f0",
+    "--tone-171713f5": "#102238f5",
+    "--tone-1b1b16": "#11243A",
+    "--tone-1d1b1412": "#11243A12",
+    "--tone-22221c": "#172D46",
+    "--tone-282720": "#1D3853",
+    "--tone-342f25": "#274963",
+    "--tone-34322b": "#233F5A",
+    "--tone-383730": "#2A4C67",
+    "--tone-453a26": "#325972",
+    "--tone-54462f": "#365A79",
+    "--tone-a99b80": "#92AFC2",
+    "--tone-b5a689": "#A1B7C9",
+    "--tone-b7a887": "#A2BACC",
+    "--tone-b7ad9560": "#AEC3D460",
+    "--tone-bba06a0d": "#91C6E40d",
+    "--tone-bba06a80": "#91C6E480",
+    "--tone-bbab88": "#A2BACB",
+    "--tone-cabb9b": "#BACFDB",
+    "--tone-d0c2a4": "#C6D7E4",
+    "--tone-d0c7b4": "#C9DBE8",
+    "--tone-d0c7b5": "#CBDCE9",
+    "--tone-d2c8b8": "#CCDDEA",
+    "--tone-d4cbb7": "#C6D9E5",
+    "--tone-d5ccbb": "#D3E2EE",
+    "--tone-d6cbb6": "#C9DAE7",
+    "--tone-d8c9aa": "#D3E4EF",
+    "--tone-dfd6c4": "#D8E5EF",
+    "--tone-e0d4be": "#D9E7F0",
+    "--tone-e5dccd": "#E0EAF2",
+    "--tone-e6d8b9": "#E0EBF4",
+    "--tone-e6dac4": "#E1ECF5",
+    "--tone-e7ddc8": "#E5EEF6",
+    "--tone-e8ddc9": "#DEEAF3",
+    "--tone-e9dec3": "#E7F0F7",
+    "--tone-e9e1d2": "#DFEAF3",
+    "--tone-eae2d1": "#E6EFF6",
+    "--tone-f2e7cf": "#EAF2F8",
+    "--tone-f4ecdc": "#ECF3F8",
+    "--tone-f4ecde": "#ECF3F8",
+    "--tone-fdf9ed80": "#F8FBFE80",
+    "--tone-fff1": "#fff1",
+    "--tone-fffdf8": "#F8FBFE"
+  },
+  "templateStudio": {
+    "name": "Nice Digitals Templates",
+    "address": "295 Madison Avenue 12th Floor, New York, NY, 10017",
+    "socials": {
+      "Facebook": "https://www.facebook.com/NiceDigitalsCom/",
+      "Instagram": "https://www.instagram.com/nicedigitals/",
+      "X": "https://x.com/nicedigitals",
+      "LinkedIn": "https://www.linkedin.com/company/nice-digitals/"
+    },
+    "phone": "(000) 000-0000",
+    "email": "admin@example.com",
+    "emergencyPhone": "(XXX) XXX-XXXX",
+    "officeHours": "[BUSINESS HOURS]",
+    "serviceAreas": "[CITIES / REGIONS SERVED]"
+  },
+  "socialLabel": "Template studio social links",
+  "company": "Nice Digitals Templates",
+  "brand": "AeroVale",
+  "tagline": "Heating & Cooling",
+  "concept": true,
+  "phone": "",
+  "email": "",
+  "officeAddress": "",
+  "officeHours": "",
+  "mapEmbedUrl": "",
+  "locationNames": [],
+  "siteOrigin": "",
+  "imageSources": [
+    {
+      "image": "images/technician.webp",
+      "credit": "Joel Muniz",
+      "url": "https://unsplash.com/photos/8RbiLgfqoqQ",
+      "alt": "Technician working on an outdoor air conditioning unit"
+    },
+    {
+      "image": "images/mini-split.webp",
+      "credit": "Erik Mclean",
+      "url": "https://unsplash.com/photos/dNBNSuunUVE",
+      "alt": "Mini-split outdoor unit mounted outside a home"
+    },
+    {
+      "image": "images/heat-pump.webp",
+      "credit": "alpha innotec",
+      "url": "https://unsplash.com/photos/4VCm8l6wLQY",
+      "alt": "Outdoor heat pump beside a brick home"
+    },
+    {
+      "image": "images/rooftop.webp",
+      "credit": "Seyjoon Park",
+      "url": "https://unsplash.com/photos/fMW6eqMSYeQ",
+      "alt": "Rooftop ventilation equipment"
+    },
+    {
+      "image": "images/ac.webp",
+      "credit": "Khanh Do",
+      "url": "https://unsplash.com/photos/Al9lWh3XKGM",
+      "alt": "Air conditioning condenser in sunlight"
+    },
+    {
+      "image": "images/ductwork.webp",
+      "credit": "Taylor Vick",
+      "url": "https://unsplash.com/photos/qVXFewdVWn4",
+      "alt": "Commercial HVAC ductwork and air vent"
+    },
+    {
+      "image": "images/air-quality.webp",
+      "credit": "VBreathe",
+      "url": "https://unsplash.com/photos/M4OilrUTWyc",
+      "alt": "Illustrative air purifier"
+    },
+    {
+      "image": "images/heating.webp",
+      "credit": "Immo Wegmann",
+      "url": "https://unsplash.com/photos/2nsQWyPU6tw",
+      "alt": "Mechanical heating system pipes and valves"
+    },
+    {
+      "image": "images/home.webp",
+      "credit": "Erik Mclean",
+      "url": "https://unsplash.com/photos/Vdp_tNcyUcE",
+      "alt": "Outdoor heat pump units at a residence"
+    },
+    {
+      "image": "images/thermostat.webp",
+      "credit": "Erik Mclean",
+      "url": "https://unsplash.com/photos/w3l6iGRvmkw",
+      "alt": "Wall-mounted thermostat dial"
+    },
+    {
+      "image": "images/commercial.webp",
+      "credit": "Vlad Deep",
+      "url": "https://unsplash.com/photos/WTt_UxmqGj8",
+      "alt": "Suspended commercial HVAC unit"
+    },
+    {
+      "image": "images/fans.webp",
+      "credit": "Arno Senoner",
+      "url": "https://unsplash.com/photos/cU_hS2TlDZI",
+      "alt": "Industrial rooftop cooling fans"
+    },
+    {
+      "image": "images/ventilation.webp",
+      "credit": "Zane Schaffer",
+      "url": "https://unsplash.com/photos/jvV9jTYUcgo",
+      "alt": "Roof ventilation duct"
+    },
+    {
+      "image": "images/interior.webp",
+      "credit": "Jaimes Renz Tormis",
+      "url": "https://unsplash.com/photos/roDkXfvyCTU",
+      "alt": "Modern commercial interior with greenery"
+    }
+  ],
+  "services": [
+    {
+      "slug": "air-conditioning-installation",
+      "name": "Air Conditioning Installation",
+      "category": "Residential",
+      "image": "ac.webp",
+      "alt": "Air conditioning condenser in sunlight",
+      "summary": "Select a properly sized cooling system, review the installation location, airflow and commissioning requirements.",
+      "signs": [
+        "Planning a new space or system",
+        "Existing equipment cannot meet current needs",
+        "Questions about system size or compatibility"
+      ],
+      "steps": [
+        "Discuss the space, goals and existing equipment",
+        "Confirm appropriate design and installation scope",
+        "Review startup, controls and documentation"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "air-conditioning-repair",
+      "name": "Air Conditioning Repair",
+      "category": "Residential",
+      "image": "technician.webp",
+      "alt": "Technician working on an outdoor air conditioning unit",
+      "summary": "Investigate weak cooling, unusual sounds and uneven temperatures using a professional diagnostic visit.",
+      "signs": [
+        "The system is not operating as expected",
+        "Uneven temperature or abnormal operating sounds",
+        "An error message or performance concern"
+      ],
+      "steps": [
+        "Describe the symptoms and system history",
+        "A qualified technician assesses the relevant equipment",
+        "Review findings and approved repair options"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "air-conditioning-replacement",
+      "name": "Air Conditioning Replacement",
+      "category": "Residential",
+      "image": "home.webp",
+      "alt": "Outdoor heat pump units at a residence",
+      "summary": "Compare repair and replacement options based on unit condition, load, compatibility and operating costs.",
+      "signs": [
+        "Equipment is aging or frequently fails",
+        "Comfort needs have changed",
+        "Repair costs and alternatives need review"
+      ],
+      "steps": [
+        "Assess current equipment and compatibility",
+        "Compare replacement options and practical scope",
+        "Discuss installation schedule and commissioning"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "air-conditioning-maintenance",
+      "name": "Air Conditioning Maintenance",
+      "category": "Residential",
+      "image": "ac.webp",
+      "alt": "Air conditioning condenser in sunlight",
+      "summary": "Review coils, drainage, filters and operating performance ahead of the cooling season.",
+      "signs": [
+        "Seasonal service is due",
+        "Equipment performance has changed",
+        "You want to plan ongoing care"
+      ],
+      "steps": [
+        "Review the equipment and service history",
+        "Complete agreed inspection and performance checks",
+        "Discuss observations and next maintenance timing"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "heating-system-installation",
+      "name": "Heating System Installation",
+      "category": "Residential",
+      "image": "heating.webp",
+      "alt": "Mechanical heating system pipes and valves",
+      "summary": "Plan a heating system matched to building needs, distribution, controls and safe operation.",
+      "signs": [
+        "Planning a new space or system",
+        "Existing equipment cannot meet current needs",
+        "Questions about system size or compatibility"
+      ],
+      "steps": [
+        "Discuss the space, goals and existing equipment",
+        "Confirm appropriate design and installation scope",
+        "Review startup, controls and documentation"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "heating-system-repair",
+      "name": "Heating System Repair",
+      "category": "Residential",
+      "image": "technician.webp",
+      "alt": "Technician working on an outdoor air conditioning unit",
+      "summary": "Investigate a heating system that fails to start, cycles frequently or delivers inconsistent warmth.",
+      "signs": [
+        "The system is not operating as expected",
+        "Uneven temperature or abnormal operating sounds",
+        "An error message or performance concern"
+      ],
+      "steps": [
+        "Describe the symptoms and system history",
+        "A qualified technician assesses the relevant equipment",
+        "Review findings and approved repair options"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "heating-system-replacement",
+      "name": "Heating System Replacement",
+      "category": "Residential",
+      "image": "heat-pump.webp",
+      "alt": "Outdoor heat pump beside a brick home",
+      "summary": "Compare suitable equipment options and discuss compatibility with existing distribution and controls.",
+      "signs": [
+        "Equipment is aging or frequently fails",
+        "Comfort needs have changed",
+        "Repair costs and alternatives need review"
+      ],
+      "steps": [
+        "Assess current equipment and compatibility",
+        "Compare replacement options and practical scope",
+        "Discuss installation schedule and commissioning"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "heating-system-maintenance",
+      "name": "Heating System Maintenance",
+      "category": "Residential",
+      "image": "heating.webp",
+      "alt": "Mechanical heating system pipes and valves",
+      "summary": "Schedule qualified seasonal inspection of heating performance, components and controls.",
+      "signs": [
+        "Seasonal service is due",
+        "Equipment performance has changed",
+        "You want to plan ongoing care"
+      ],
+      "steps": [
+        "Review the equipment and service history",
+        "Complete agreed inspection and performance checks",
+        "Discuss observations and next maintenance timing"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "furnace-installation",
+      "name": "Furnace Installation",
+      "category": "Residential",
+      "image": "heating.webp",
+      "alt": "Mechanical heating system pipes and valves",
+      "summary": "Review furnace capacity, venting, airflow and professional commissioning requirements.",
+      "signs": [
+        "Planning a new space or system",
+        "Existing equipment cannot meet current needs",
+        "Questions about system size or compatibility"
+      ],
+      "steps": [
+        "Discuss the space, goals and existing equipment",
+        "Confirm appropriate design and installation scope",
+        "Review startup, controls and documentation"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "furnace-repair",
+      "name": "Furnace Repair",
+      "category": "Residential",
+      "image": "technician.webp",
+      "alt": "Technician working on an outdoor air conditioning unit",
+      "summary": "Arrange qualified assessment of ignition, controls, airflow and heating system faults.",
+      "signs": [
+        "The system is not operating as expected",
+        "Uneven temperature or abnormal operating sounds",
+        "An error message or performance concern"
+      ],
+      "steps": [
+        "Describe the symptoms and system history",
+        "A qualified technician assesses the relevant equipment",
+        "Review findings and approved repair options"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "furnace-maintenance",
+      "name": "Furnace Maintenance",
+      "category": "Residential",
+      "image": "heating.webp",
+      "alt": "Mechanical heating system pipes and valves",
+      "summary": "Plan preventive checks of safety controls, filtration and furnace operation before colder weather.",
+      "signs": [
+        "Seasonal service is due",
+        "Equipment performance has changed",
+        "You want to plan ongoing care"
+      ],
+      "steps": [
+        "Review the equipment and service history",
+        "Complete agreed inspection and performance checks",
+        "Discuss observations and next maintenance timing"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "heat-pump-installation",
+      "name": "Heat Pump Installation",
+      "category": "Residential",
+      "image": "heat-pump.webp",
+      "alt": "Outdoor heat pump beside a brick home",
+      "summary": "Review heat pump sizing, placement, electrical requirements and seasonal heating and cooling needs.",
+      "signs": [
+        "Planning a new space or system",
+        "Existing equipment cannot meet current needs",
+        "Questions about system size or compatibility"
+      ],
+      "steps": [
+        "Discuss the space, goals and existing equipment",
+        "Confirm appropriate design and installation scope",
+        "Review startup, controls and documentation"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "heat-pump-repair",
+      "name": "Heat Pump Repair",
+      "category": "Residential",
+      "image": "technician.webp",
+      "alt": "Technician working on an outdoor air conditioning unit",
+      "summary": "Investigate low output, abnormal cycling, defrost issues and heating or cooling performance.",
+      "signs": [
+        "The system is not operating as expected",
+        "Uneven temperature or abnormal operating sounds",
+        "An error message or performance concern"
+      ],
+      "steps": [
+        "Describe the symptoms and system history",
+        "A qualified technician assesses the relevant equipment",
+        "Review findings and approved repair options"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "heat-pump-maintenance",
+      "name": "Heat Pump Maintenance",
+      "category": "Residential",
+      "image": "heat-pump.webp",
+      "alt": "Outdoor heat pump beside a brick home",
+      "summary": "Plan seasonal heat pump checks, outdoor coil condition and performance review.",
+      "signs": [
+        "Seasonal service is due",
+        "Equipment performance has changed",
+        "You want to plan ongoing care"
+      ],
+      "steps": [
+        "Review the equipment and service history",
+        "Complete agreed inspection and performance checks",
+        "Discuss observations and next maintenance timing"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "ductless-mini-split-installation",
+      "name": "Ductless Mini-Split Installation",
+      "category": "Residential",
+      "image": "mini-split.webp",
+      "alt": "Mini-split outdoor unit mounted outside a home",
+      "summary": "Explore zoned heating and cooling, indoor head placement and outdoor unit compatibility.",
+      "signs": [
+        "Planning a new space or system",
+        "Existing equipment cannot meet current needs",
+        "Questions about system size or compatibility"
+      ],
+      "steps": [
+        "Discuss the space, goals and existing equipment",
+        "Confirm appropriate design and installation scope",
+        "Review startup, controls and documentation"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "ductless-mini-split-repair",
+      "name": "Ductless Mini-Split Repair",
+      "category": "Residential",
+      "image": "mini-split.webp",
+      "alt": "Mini-split outdoor unit mounted outside a home",
+      "summary": "Investigate inconsistent room temperature, fault indicators and drainage or airflow symptoms.",
+      "signs": [
+        "The system is not operating as expected",
+        "Uneven temperature or abnormal operating sounds",
+        "An error message or performance concern"
+      ],
+      "steps": [
+        "Describe the symptoms and system history",
+        "A qualified technician assesses the relevant equipment",
+        "Review findings and approved repair options"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "ductless-mini-split-maintenance",
+      "name": "Ductless Mini-Split Maintenance",
+      "category": "Residential",
+      "image": "technician.webp",
+      "alt": "Technician working on an outdoor air conditioning unit",
+      "summary": "Arrange qualified inspection of indoor filters, coils, drain condition and outdoor performance.",
+      "signs": [
+        "Seasonal service is due",
+        "Equipment performance has changed",
+        "You want to plan ongoing care"
+      ],
+      "steps": [
+        "Review the equipment and service history",
+        "Complete agreed inspection and performance checks",
+        "Discuss observations and next maintenance timing"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "thermostat-installation",
+      "name": "Thermostat Installation",
+      "category": "Residential",
+      "image": "thermostat.webp",
+      "alt": "Wall-mounted thermostat dial",
+      "summary": "Choose a compatible temperature controller and verify configuration with the HVAC equipment.",
+      "signs": [
+        "Planning a new space or system",
+        "Existing equipment cannot meet current needs",
+        "Questions about system size or compatibility"
+      ],
+      "steps": [
+        "Discuss the space, goals and existing equipment",
+        "Confirm appropriate design and installation scope",
+        "Review startup, controls and documentation"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "smart-thermostat-installation",
+      "name": "Smart Thermostat Installation",
+      "category": "Residential",
+      "image": "thermostat.webp",
+      "alt": "Wall-mounted thermostat dial",
+      "summary": "Review system wiring compatibility, scheduling features and connected control options.",
+      "signs": [
+        "Planning a new space or system",
+        "Existing equipment cannot meet current needs",
+        "Questions about system size or compatibility"
+      ],
+      "steps": [
+        "Discuss the space, goals and existing equipment",
+        "Confirm appropriate design and installation scope",
+        "Review startup, controls and documentation"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "hvac-system-replacement",
+      "name": "HVAC System Replacement",
+      "category": "Residential",
+      "image": "home.webp",
+      "alt": "Outdoor heat pump units at a residence",
+      "summary": "Compare complete-system options based on equipment condition, comfort priorities and building needs.",
+      "signs": [
+        "Equipment is aging or frequently fails",
+        "Comfort needs have changed",
+        "Repair costs and alternatives need review"
+      ],
+      "steps": [
+        "Assess current equipment and compatibility",
+        "Compare replacement options and practical scope",
+        "Discuss installation schedule and commissioning"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "commercial-hvac-installation",
+      "name": "Commercial HVAC Installation",
+      "category": "Commercial",
+      "image": "commercial.webp",
+      "alt": "Suspended commercial HVAC unit",
+      "summary": "Coordinate equipment selection, installation access, building schedules and commissioning for commercial spaces.",
+      "signs": [
+        "Planning a new space or system",
+        "Existing equipment cannot meet current needs",
+        "Questions about system size or compatibility"
+      ],
+      "steps": [
+        "Discuss the space, goals and existing equipment",
+        "Confirm appropriate design and installation scope",
+        "Review startup, controls and documentation"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "commercial-hvac-repair",
+      "name": "Commercial HVAC Repair",
+      "category": "Commercial",
+      "image": "technician.webp",
+      "alt": "Technician working on an outdoor air conditioning unit",
+      "summary": "Assess unexpected system faults and help plan service around business needs.",
+      "signs": [
+        "The system is not operating as expected",
+        "Uneven temperature or abnormal operating sounds",
+        "An error message or performance concern"
+      ],
+      "steps": [
+        "Describe the symptoms and system history",
+        "A qualified technician assesses the relevant equipment",
+        "Review findings and approved repair options"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "commercial-hvac-maintenance",
+      "name": "Commercial HVAC Maintenance",
+      "category": "Commercial",
+      "image": "fans.webp",
+      "alt": "Industrial rooftop cooling fans",
+      "summary": "Develop preventive inspection schedules matched to building occupancy and equipment duty cycles.",
+      "signs": [
+        "Seasonal service is due",
+        "Equipment performance has changed",
+        "You want to plan ongoing care"
+      ],
+      "steps": [
+        "Review the equipment and service history",
+        "Complete agreed inspection and performance checks",
+        "Discuss observations and next maintenance timing"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "commercial-air-conditioning",
+      "name": "Commercial Air Conditioning",
+      "category": "Commercial",
+      "image": "commercial.webp",
+      "alt": "Suspended commercial HVAC unit",
+      "summary": "Explore cooling options for offices, retail areas and other commercial comfort zones.",
+      "signs": [
+        "Comfort or air distribution concerns",
+        "Planning upgrades to the space",
+        "Questions about equipment compatibility"
+      ],
+      "steps": [
+        "Confirm priorities and existing system details",
+        "Review suitable equipment or improvements",
+        "Explain next steps and maintenance considerations"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "commercial-heating-systems",
+      "name": "Commercial Heating Systems",
+      "category": "Commercial",
+      "image": "heating.webp",
+      "alt": "Mechanical heating system pipes and valves",
+      "summary": "Review heat distribution, equipment capacity and control zones for occupied buildings.",
+      "signs": [
+        "Comfort or air distribution concerns",
+        "Planning upgrades to the space",
+        "Questions about equipment compatibility"
+      ],
+      "steps": [
+        "Confirm priorities and existing system details",
+        "Review suitable equipment or improvements",
+        "Explain next steps and maintenance considerations"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "rooftop-hvac-units",
+      "name": "Rooftop HVAC Units",
+      "category": "Commercial",
+      "image": "rooftop.webp",
+      "alt": "Rooftop ventilation equipment",
+      "summary": "Evaluate packaged rooftop equipment condition, access, controls and replacement requirements.",
+      "signs": [
+        "Comfort or air distribution concerns",
+        "Planning upgrades to the space",
+        "Questions about equipment compatibility"
+      ],
+      "steps": [
+        "Confirm priorities and existing system details",
+        "Review suitable equipment or improvements",
+        "Explain next steps and maintenance considerations"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "commercial-heat-pumps",
+      "name": "Commercial Heat Pumps",
+      "category": "Commercial",
+      "image": "heat-pump.webp",
+      "alt": "Outdoor heat pump beside a brick home",
+      "summary": "Assess heat-pump applications for commercial heating, cooling and multi-zone requirements.",
+      "signs": [
+        "Comfort or air distribution concerns",
+        "Planning upgrades to the space",
+        "Questions about equipment compatibility"
+      ],
+      "steps": [
+        "Confirm priorities and existing system details",
+        "Review suitable equipment or improvements",
+        "Explain next steps and maintenance considerations"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "commercial-ventilation",
+      "name": "Commercial Ventilation",
+      "category": "Commercial",
+      "image": "ventilation.webp",
+      "alt": "Roof ventilation duct",
+      "summary": "Review outdoor-air ventilation, exhaust pathways and equipment needs for the space.",
+      "signs": [
+        "Comfort or air distribution concerns",
+        "Planning upgrades to the space",
+        "Questions about equipment compatibility"
+      ],
+      "steps": [
+        "Confirm priorities and existing system details",
+        "Review suitable equipment or improvements",
+        "Explain next steps and maintenance considerations"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "commercial-hvac-system-replacement",
+      "name": "Commercial HVAC System Replacement",
+      "category": "Commercial",
+      "image": "fans.webp",
+      "alt": "Industrial rooftop cooling fans",
+      "summary": "Plan replacement scope, shutdown windows and integration with existing mechanical systems.",
+      "signs": [
+        "Equipment is aging or frequently fails",
+        "Comfort needs have changed",
+        "Repair costs and alternatives need review"
+      ],
+      "steps": [
+        "Assess current equipment and compatibility",
+        "Compare replacement options and practical scope",
+        "Discuss installation schedule and commissioning"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "hvac-system-design-and-planning",
+      "name": "HVAC System Design and Planning",
+      "category": "Commercial",
+      "image": "commercial.webp",
+      "alt": "Suspended commercial HVAC unit",
+      "summary": "Discuss load assessment, zoning, equipment placement and coordination with qualified design professionals.",
+      "signs": [
+        "Comfort or air distribution concerns",
+        "Planning upgrades to the space",
+        "Questions about equipment compatibility"
+      ],
+      "steps": [
+        "Confirm priorities and existing system details",
+        "Review suitable equipment or improvements",
+        "Explain next steps and maintenance considerations"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "commercial-hvac-diagnostics",
+      "name": "Commercial HVAC Diagnostics",
+      "category": "Commercial",
+      "image": "thermostat.webp",
+      "alt": "Wall-mounted thermostat dial",
+      "summary": "Review reported faults, control trends, equipment condition and the diagnostic scope.",
+      "signs": [
+        "The system is not operating as expected",
+        "Uneven temperature or abnormal operating sounds",
+        "An error message or performance concern"
+      ],
+      "steps": [
+        "Describe the symptoms and system history",
+        "A qualified technician assesses the relevant equipment",
+        "Review findings and approved repair options"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "commercial-preventive-maintenance",
+      "name": "Commercial Preventive Maintenance",
+      "category": "Commercial",
+      "image": "rooftop.webp",
+      "alt": "Rooftop ventilation equipment",
+      "summary": "Create a configurable inspection schedule for rooftop, packaged and mechanical equipment.",
+      "signs": [
+        "Seasonal service is due",
+        "Equipment performance has changed",
+        "You want to plan ongoing care"
+      ],
+      "steps": [
+        "Review the equipment and service history",
+        "Complete agreed inspection and performance checks",
+        "Discuss observations and next maintenance timing"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "mechanical-room-hvac-services",
+      "name": "Mechanical Room HVAC Services",
+      "category": "Commercial",
+      "image": "heating.webp",
+      "alt": "Mechanical heating system pipes and valves",
+      "summary": "Review the condition and service access of mechanical equipment, pumps, pipes and related components.",
+      "signs": [
+        "Comfort or air distribution concerns",
+        "Planning upgrades to the space",
+        "Questions about equipment compatibility"
+      ],
+      "steps": [
+        "Confirm priorities and existing system details",
+        "Review suitable equipment or improvements",
+        "Explain next steps and maintenance considerations"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "industrial-hvac-solutions",
+      "name": "Industrial HVAC Solutions",
+      "category": "Commercial",
+      "image": "fans.webp",
+      "alt": "Industrial rooftop cooling fans",
+      "summary": "Discuss specialized industrial ventilation and climate requirements; availability must be confirmed.",
+      "signs": [
+        "Comfort or air distribution concerns",
+        "Planning upgrades to the space",
+        "Questions about equipment compatibility"
+      ],
+      "steps": [
+        "Confirm priorities and existing system details",
+        "Review suitable equipment or improvements",
+        "Explain next steps and maintenance considerations"
+      ],
+      "optional": true
+    },
+    {
+      "slug": "indoor-air-quality-assessment",
+      "name": "Indoor Air Quality Assessment",
+      "category": "Indoor Air Quality",
+      "image": "air-quality.webp",
+      "alt": "Illustrative air purifier",
+      "summary": "Discuss comfort, ventilation, filtration and humidity concerns and appropriate professional assessment.",
+      "signs": [
+        "Comfort or air distribution concerns",
+        "Planning upgrades to the space",
+        "Questions about equipment compatibility"
+      ],
+      "steps": [
+        "Confirm priorities and existing system details",
+        "Review suitable equipment or improvements",
+        "Explain next steps and maintenance considerations"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "air-purification-systems",
+      "name": "Air Purification Systems",
+      "category": "Indoor Air Quality",
+      "image": "air-quality.webp",
+      "alt": "Illustrative air purifier",
+      "summary": "Compare suitable air-cleaning options, room size, maintenance needs and system compatibility.",
+      "signs": [
+        "Comfort or air distribution concerns",
+        "Planning upgrades to the space",
+        "Questions about equipment compatibility"
+      ],
+      "steps": [
+        "Confirm priorities and existing system details",
+        "Review suitable equipment or improvements",
+        "Explain next steps and maintenance considerations"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "air-filtration-installation",
+      "name": "Air Filtration Installation",
+      "category": "Indoor Air Quality",
+      "image": "ductwork.webp",
+      "alt": "Commercial HVAC ductwork and air vent",
+      "summary": "Review filter fit, airflow resistance and appropriate filtration choices with a technician.",
+      "signs": [
+        "Planning a new space or system",
+        "Existing equipment cannot meet current needs",
+        "Questions about system size or compatibility"
+      ],
+      "steps": [
+        "Discuss the space, goals and existing equipment",
+        "Confirm appropriate design and installation scope",
+        "Review startup, controls and documentation"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "hepa-filtration-solutions",
+      "name": "HEPA Filtration Solutions",
+      "category": "Indoor Air Quality",
+      "image": "air-quality.webp",
+      "alt": "Illustrative air purifier",
+      "summary": "Explore HEPA options where applicable; confirm air-handler compatibility before installation.",
+      "signs": [
+        "Comfort or air distribution concerns",
+        "Planning upgrades to the space",
+        "Questions about equipment compatibility"
+      ],
+      "steps": [
+        "Confirm priorities and existing system details",
+        "Review suitable equipment or improvements",
+        "Explain next steps and maintenance considerations"
+      ],
+      "optional": true
+    },
+    {
+      "slug": "whole-home-air-purifiers",
+      "name": "Whole-Home Air Purifiers",
+      "category": "Indoor Air Quality",
+      "image": "air-quality.webp",
+      "alt": "Illustrative air purifier",
+      "summary": "Consider central air-cleaning options, system airflow and filter maintenance needs.",
+      "signs": [
+        "Comfort or air distribution concerns",
+        "Planning upgrades to the space",
+        "Questions about equipment compatibility"
+      ],
+      "steps": [
+        "Confirm priorities and existing system details",
+        "Review suitable equipment or improvements",
+        "Explain next steps and maintenance considerations"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "humidity-control-systems",
+      "name": "Humidity Control Systems",
+      "category": "Indoor Air Quality",
+      "image": "interior.webp",
+      "alt": "Modern commercial interior with greenery",
+      "summary": "Discuss indoor humidity concerns and potential humidification or dehumidification solutions.",
+      "signs": [
+        "Comfort or air distribution concerns",
+        "Planning upgrades to the space",
+        "Questions about equipment compatibility"
+      ],
+      "steps": [
+        "Confirm priorities and existing system details",
+        "Review suitable equipment or improvements",
+        "Explain next steps and maintenance considerations"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "dehumidifier-installation",
+      "name": "Dehumidifier Installation",
+      "category": "Indoor Air Quality",
+      "image": "air-quality.webp",
+      "alt": "Illustrative air purifier",
+      "summary": "Review excess humidity, suitable capacity, drainage and placement for professional installation.",
+      "signs": [
+        "Planning a new space or system",
+        "Existing equipment cannot meet current needs",
+        "Questions about system size or compatibility"
+      ],
+      "steps": [
+        "Discuss the space, goals and existing equipment",
+        "Confirm appropriate design and installation scope",
+        "Review startup, controls and documentation"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "humidifier-installation",
+      "name": "Humidifier Installation",
+      "category": "Indoor Air Quality",
+      "image": "heating.webp",
+      "alt": "Mechanical heating system pipes and valves",
+      "summary": "Review dry-air concerns, system compatibility and water supply and maintenance needs.",
+      "signs": [
+        "Planning a new space or system",
+        "Existing equipment cannot meet current needs",
+        "Questions about system size or compatibility"
+      ],
+      "steps": [
+        "Discuss the space, goals and existing equipment",
+        "Confirm appropriate design and installation scope",
+        "Review startup, controls and documentation"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "ventilation-improvement",
+      "name": "Ventilation Improvement",
+      "category": "Indoor Air Quality",
+      "image": "ventilation.webp",
+      "alt": "Roof ventilation duct",
+      "summary": "Assess stale-air concerns, air exchange, exhaust and outside-air needs.",
+      "signs": [
+        "Comfort or air distribution concerns",
+        "Planning upgrades to the space",
+        "Questions about equipment compatibility"
+      ],
+      "steps": [
+        "Confirm priorities and existing system details",
+        "Review suitable equipment or improvements",
+        "Explain next steps and maintenance considerations"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "uv-air-treatment-systems",
+      "name": "UV Air Treatment Systems",
+      "category": "Indoor Air Quality",
+      "image": "commercial.webp",
+      "alt": "Suspended commercial HVAC unit",
+      "summary": "Review optional UV air-treatment compatibility, placement and qualified installation requirements.",
+      "signs": [
+        "Comfort or air distribution concerns",
+        "Planning upgrades to the space",
+        "Questions about equipment compatibility"
+      ],
+      "steps": [
+        "Confirm priorities and existing system details",
+        "Review suitable equipment or improvements",
+        "Explain next steps and maintenance considerations"
+      ],
+      "optional": true
+    },
+    {
+      "slug": "air-duct-inspection",
+      "name": "Air Duct Inspection",
+      "category": "Indoor Air Quality",
+      "image": "ductwork.webp",
+      "alt": "Commercial HVAC ductwork and air vent",
+      "summary": "Arrange visual assessment of duct condition, accessible connections and airflow concerns.",
+      "signs": [
+        "Seasonal service is due",
+        "Equipment performance has changed",
+        "You want to plan ongoing care"
+      ],
+      "steps": [
+        "Review the equipment and service history",
+        "Complete agreed inspection and performance checks",
+        "Discuss observations and next maintenance timing"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "air-duct-cleaning",
+      "name": "Air Duct Cleaning",
+      "category": "Indoor Air Quality",
+      "image": "ductwork.webp",
+      "alt": "Commercial HVAC ductwork and air vent",
+      "summary": "Discuss whether documented duct conditions warrant cleaning and confirm availability first.",
+      "signs": [
+        "Comfort or air distribution concerns",
+        "Planning upgrades to the space",
+        "Questions about equipment compatibility"
+      ],
+      "steps": [
+        "Confirm priorities and existing system details",
+        "Review suitable equipment or improvements",
+        "Explain next steps and maintenance considerations"
+      ],
+      "optional": true
+    },
+    {
+      "slug": "air-quality-improvement-solutions",
+      "name": "Air Quality Improvement Solutions",
+      "category": "Indoor Air Quality",
+      "image": "interior.webp",
+      "alt": "Modern commercial interior with greenery",
+      "summary": "Combine ventilation, filtration and humidity considerations into a practical improvement plan.",
+      "signs": [
+        "Comfort or air distribution concerns",
+        "Planning upgrades to the space",
+        "Questions about equipment compatibility"
+      ],
+      "steps": [
+        "Confirm priorities and existing system details",
+        "Review suitable equipment or improvements",
+        "Explain next steps and maintenance considerations"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "hvac-troubleshooting",
+      "name": "HVAC Troubleshooting",
+      "category": "Additional Services",
+      "image": "technician.webp",
+      "alt": "Technician working on an outdoor air conditioning unit",
+      "summary": "Identify reported faults and prepare an appropriate professional diagnostic visit.",
+      "signs": [
+        "The system is not operating as expected",
+        "Uneven temperature or abnormal operating sounds",
+        "An error message or performance concern"
+      ],
+      "steps": [
+        "Describe the symptoms and system history",
+        "A qualified technician assesses the relevant equipment",
+        "Review findings and approved repair options"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "hvac-system-inspection",
+      "name": "HVAC System Inspection",
+      "category": "Additional Services",
+      "image": "technician.webp",
+      "alt": "Technician working on an outdoor air conditioning unit",
+      "summary": "Review visible equipment condition, controls and operating performance with a qualified technician.",
+      "signs": [
+        "Seasonal service is due",
+        "Equipment performance has changed",
+        "You want to plan ongoing care"
+      ],
+      "steps": [
+        "Review the equipment and service history",
+        "Complete agreed inspection and performance checks",
+        "Discuss observations and next maintenance timing"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "preventive-hvac-maintenance",
+      "name": "Preventive HVAC Maintenance",
+      "category": "Additional Services",
+      "image": "fans.webp",
+      "alt": "Industrial rooftop cooling fans",
+      "summary": "Build a care schedule around seasonal operating demands and system condition.",
+      "signs": [
+        "Seasonal service is due",
+        "Equipment performance has changed",
+        "You want to plan ongoing care"
+      ],
+      "steps": [
+        "Review the equipment and service history",
+        "Complete agreed inspection and performance checks",
+        "Discuss observations and next maintenance timing"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "emergency-hvac-repair",
+      "name": "Emergency HVAC Repair",
+      "category": "Additional Services",
+      "image": "technician.webp",
+      "alt": "Technician working on an outdoor air conditioning unit",
+      "summary": "Discuss urgent loss of heating or cooling; emergency response availability is not yet confirmed.",
+      "signs": [
+        "The system is not operating as expected",
+        "Uneven temperature or abnormal operating sounds",
+        "An error message or performance concern"
+      ],
+      "steps": [
+        "Describe the symptoms and system history",
+        "A qualified technician assesses the relevant equipment",
+        "Review findings and approved repair options"
+      ],
+      "optional": true
+    },
+    {
+      "slug": "hvac-energy-efficiency-assessment",
+      "name": "HVAC Energy Efficiency Assessment",
+      "category": "Additional Services",
+      "image": "thermostat.webp",
+      "alt": "Wall-mounted thermostat dial",
+      "summary": "Review comfort patterns, equipment condition and energy-use context without promising savings.",
+      "signs": [
+        "Comfort or air distribution concerns",
+        "Planning upgrades to the space",
+        "Questions about equipment compatibility"
+      ],
+      "steps": [
+        "Confirm priorities and existing system details",
+        "Review suitable equipment or improvements",
+        "Explain next steps and maintenance considerations"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "hvac-system-optimization",
+      "name": "HVAC System Optimization",
+      "category": "Additional Services",
+      "image": "commercial.webp",
+      "alt": "Suspended commercial HVAC unit",
+      "summary": "Discuss controls, airflow and operating patterns that may affect system performance.",
+      "signs": [
+        "Comfort or air distribution concerns",
+        "Planning upgrades to the space",
+        "Questions about equipment compatibility"
+      ],
+      "steps": [
+        "Confirm priorities and existing system details",
+        "Review suitable equipment or improvements",
+        "Explain next steps and maintenance considerations"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "ductwork-installation",
+      "name": "Ductwork Installation",
+      "category": "Additional Services",
+      "image": "ductwork.webp",
+      "alt": "Commercial HVAC ductwork and air vent",
+      "summary": "Plan air distribution pathways, sizing, sealing and accessibility for qualified installation.",
+      "signs": [
+        "Planning a new space or system",
+        "Existing equipment cannot meet current needs",
+        "Questions about system size or compatibility"
+      ],
+      "steps": [
+        "Discuss the space, goals and existing equipment",
+        "Confirm appropriate design and installation scope",
+        "Review startup, controls and documentation"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "ductwork-repair",
+      "name": "Ductwork Repair",
+      "category": "Additional Services",
+      "image": "ventilation.webp",
+      "alt": "Roof ventilation duct",
+      "summary": "Investigate accessible duct damage, leakage symptoms or disconnected air distribution paths.",
+      "signs": [
+        "The system is not operating as expected",
+        "Uneven temperature or abnormal operating sounds",
+        "An error message or performance concern"
+      ],
+      "steps": [
+        "Describe the symptoms and system history",
+        "A qualified technician assesses the relevant equipment",
+        "Review findings and approved repair options"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "ductwork-replacement",
+      "name": "Ductwork Replacement",
+      "category": "Additional Services",
+      "image": "ductwork.webp",
+      "alt": "Commercial HVAC ductwork and air vent",
+      "summary": "Evaluate aging or unsuitable duct sections and coordinate an appropriate replacement scope.",
+      "signs": [
+        "Equipment is aging or frequently fails",
+        "Comfort needs have changed",
+        "Repair costs and alternatives need review"
+      ],
+      "steps": [
+        "Assess current equipment and compatibility",
+        "Compare replacement options and practical scope",
+        "Discuss installation schedule and commissioning"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "refrigerant-leak-diagnosis-and-repair",
+      "name": "Refrigerant Leak Diagnosis and Repair",
+      "category": "Additional Services",
+      "image": "technician.webp",
+      "alt": "Technician working on an outdoor air conditioning unit",
+      "summary": "Arrange licensed or appropriately qualified leak diagnosis and repair; refrigerant work is not a DIY task.",
+      "signs": [
+        "The system is not operating as expected",
+        "Uneven temperature or abnormal operating sounds",
+        "An error message or performance concern"
+      ],
+      "steps": [
+        "Describe the symptoms and system history",
+        "A qualified technician assesses the relevant equipment",
+        "Review findings and approved repair options"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "hvac-controls-and-automation",
+      "name": "HVAC Controls and Automation",
+      "category": "Additional Services",
+      "image": "thermostat.webp",
+      "alt": "Wall-mounted thermostat dial",
+      "summary": "Review controller compatibility, zone management, schedules and building automation needs.",
+      "signs": [
+        "Comfort or air distribution concerns",
+        "Planning upgrades to the space",
+        "Questions about equipment compatibility"
+      ],
+      "steps": [
+        "Confirm priorities and existing system details",
+        "Review suitable equipment or improvements",
+        "Explain next steps and maintenance considerations"
+      ],
+      "optional": false
+    },
+    {
+      "slug": "seasonal-hvac-tune-ups",
+      "name": "Seasonal HVAC Tune-Ups",
+      "category": "Additional Services",
+      "image": "heat-pump.webp",
+      "alt": "Outdoor heat pump beside a brick home",
+      "summary": "Plan pre-season performance checks for heating and cooling equipment.",
+      "signs": [
+        "Seasonal service is due",
+        "Equipment performance has changed",
+        "You want to plan ongoing care"
+      ],
+      "steps": [
+        "Review the equipment and service history",
+        "Complete agreed inspection and performance checks",
+        "Discuss observations and next maintenance timing"
+      ],
+      "optional": false
+    }
+  ],
+  "featuredServiceSlugs": [
+    "air-conditioning-installation",
+    "heating-system-repair",
+    "heat-pump-installation",
+    "ductless-mini-split-installation",
+    "commercial-hvac-installation",
+    "indoor-air-quality-assessment"
+  ],
+  "principles": [
+    {
+      "title": "Clear communication.",
+      "text": "Explain the service scope, options and next steps in plain language before work begins."
+    },
+    {
+      "title": "Thoughtful workmanship.",
+      "text": "Respect the property, review the equipment carefully and discuss appropriate service choices."
+    },
+    {
+      "title": "Comfort comes first.",
+      "text": "Consider the needs of the building and the people who use it, not a one-size-fits-all solution."
+    }
+  ],
+  "plans": [
+    {
+      "title": "Basic Maintenance Plan",
+      "description": "A configurable starting point for routine equipment checks.",
+      "features": [
+        "Scheduled HVAC inspection",
+        "Basic system performance check",
+        "Filter inspection",
+        "Thermostat inspection"
+      ]
+    },
+    {
+      "title": "Standard Maintenance Plan",
+      "description": "A seasonal care option for heating and cooling systems.",
+      "features": [
+        "Seasonal HVAC inspection",
+        "System cleaning where applicable",
+        "Electrical component inspection",
+        "Performance testing",
+        "Filter condition assessment"
+      ]
+    },
+    {
+      "title": "Premium Maintenance Plan",
+      "description": "A comprehensive preventive-care example; terms must be confirmed.",
+      "features": [
+        "Comprehensive preventive inspection",
+        "Heating and cooling evaluation",
+        "System performance review",
+        "Priority service only if confirmed"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "residential-cooling-upgrade",
+      "title": "Residential cooling upgrade",
+      "category": "Residential",
+      "image": "ac.webp",
+      "service": "air-conditioning-replacement",
+      "summary": "A sample scope for replacing an aging outdoor and indoor cooling system."
+    },
+    {
+      "slug": "commercial-system-installation",
+      "title": "Commercial system installation",
+      "category": "Commercial",
+      "image": "commercial.webp",
+      "service": "commercial-hvac-installation",
+      "summary": "A sample plan coordinating equipment selection, access, building use and startup."
+    },
+    {
+      "slug": "ductless-zone-comfort",
+      "title": "Ductless zone comfort",
+      "category": "Residential",
+      "image": "mini-split.webp",
+      "service": "ductless-mini-split-installation",
+      "summary": "A sample retrofit providing a configurable zoned comfort option."
+    },
+    {
+      "slug": "rooftop-equipment-assessment",
+      "title": "Rooftop equipment assessment",
+      "category": "Commercial",
+      "image": "rooftop.webp",
+      "service": "rooftop-hvac-units",
+      "summary": "A sample rooftop equipment review focused on access, condition and service planning."
+    },
+    {
+      "slug": "heat-pump-replacement",
+      "title": "Heat pump replacement",
+      "category": "Residential",
+      "image": "heat-pump.webp",
+      "service": "heat-pump-installation",
+      "summary": "An example heating and cooling upgrade for a property."
+    },
+    {
+      "slug": "ventilation-improvement",
+      "title": "Ventilation improvement",
+      "category": "Commercial",
+      "image": "ventilation.webp",
+      "service": "commercial-ventilation",
+      "summary": "Illustrative ventilation equipment planning and airflow review."
+    },
+    {
+      "slug": "indoor-air-quality-review",
+      "title": "Indoor air quality review",
+      "category": "Residential",
+      "image": "air-quality.webp",
+      "service": "indoor-air-quality-assessment",
+      "summary": "A sample project assessing comfort, filtration and humidity concerns."
+    },
+    {
+      "slug": "mechanical-heating-upgrade",
+      "title": "Mechanical heating upgrade",
+      "category": "Commercial",
+      "image": "heating.webp",
+      "service": "commercial-heating-systems",
+      "summary": "A sample scope with heating equipment and mechanical room considerations."
+    },
+    {
+      "slug": "comfort-controls-upgrade",
+      "title": "Comfort controls upgrade",
+      "category": "Residential",
+      "image": "thermostat.webp",
+      "service": "smart-thermostat-installation",
+      "summary": "A sample thermostat and equipment compatibility review."
+    }
+  ],
+  "teamRoles": [
+    {
+      "title": "Installation Specialist",
+      "image": "images/heat-pump.webp",
+      "alt": "Outdoor heat pump beside a brick home",
+      "summary": "System selection and installation planning.",
+      "description": "A verified profile can introduce installed equipment experience, qualifications and commissioning responsibilities."
+    },
+    {
+      "title": "Service Technician",
+      "image": "images/technician.webp",
+      "alt": "Technician working on an outdoor air conditioning unit",
+      "summary": "Diagnostics and repair support.",
+      "description": "A verified profile can highlight service experience, relevant qualifications and diagnostic responsibilities."
+    },
+    {
+      "title": "Maintenance Coordinator",
+      "image": "images/thermostat.webp",
+      "alt": "Wall-mounted thermostat dial",
+      "summary": "Seasonal care and appointment coordination.",
+      "description": "A verified profile can explain preventive service planning and approved customer communication responsibilities."
+    }
+  ],
+  "faq": [
+    [
+      "How do I request HVAC service?",
+      "Use the service request form, select the service type and describe the concern. This is a local demonstration; no request is transmitted."
+    ],
+    [
+      "What information should I share before an appointment?",
+      "Share the system type, approximate age, symptoms and preferred appointment date. Avoid entering sensitive information in the demo form."
+    ],
+    [
+      "When should I schedule HVAC maintenance?",
+      "Discuss manufacturer recommendations, equipment condition and seasonal needs with a qualified technician."
+    ],
+    [
+      "How do I know whether repair or replacement is appropriate?",
+      "A professional assessment can consider condition, performance, compatibility, maintenance history and costs."
+    ],
+    [
+      "Do you offer residential and commercial HVAC services?",
+      "This catalogue shows configurable residential and commercial services. Confirm availability before advertising or requesting work."
+    ],
+    [
+      "Do you offer emergency service?",
+      "Emergency availability and response times have not been confirmed. No 24-hour service is claimed."
+    ],
+    [
+      "What areas do you serve?",
+      "Service areas are configurable placeholders until the actual provider supplies verified locations."
+    ],
+    [
+      "Can maintenance help system performance?",
+      "Routine professional inspection can help identify concerns and maintenance needs. Results depend on equipment condition and use."
+    ],
+    [
+      "What is a ductless mini-split system?",
+      "A ductless system uses indoor and outdoor units to serve one or more zones. A technician can assess suitability."
+    ],
+    [
+      "What is a heat pump?",
+      "A heat pump transfers heat to provide heating or cooling. Appropriate selection depends on the building, climate and equipment."
+    ],
+    [
+      "How often should I check my air filter?",
+      "Follow the equipment manufacturer’s instructions and discuss the appropriate interval with a technician."
+    ],
+    [
+      "Can I add a smart thermostat?",
+      "Compatibility depends on the system and controls. A qualified professional can review the installation requirements."
+    ],
+    [
+      "Are prices and warranties listed?",
+      "The demo does not claim prices, discounts, warranties or guarantees. Actual terms require confirmation."
+    ],
+    [
+      "Do you provide indoor air quality services?",
+      "Illustrative filtration, ventilation and humidity options are listed. Confirm actual services and system compatibility."
+    ],
+    [
+      "Is the online form a real booking?",
+      "No. The demonstration validates required fields locally and does not send or store the information."
+    ]
+  ],
+  "blogArticles": [
+    {
+      "slug": "preparing-for-an-hvac-service-visit",
+      "title": "Preparing for an HVAC service visit",
+      "category": "Maintenance",
+      "image": "technician.webp",
+      "alt": "Technician working on an outdoor air conditioning unit",
+      "summary": "Gather system details and explain the signs you have noticed.",
+      "sections": [
+        [
+          "What to consider",
+          "Note symptoms and when they occur. Keep the equipment area accessible and ask the service provider what information is appropriate to share."
+        ],
+        [
+          "The next step",
+          "Discuss the specific equipment, location and concerns with a qualified HVAC professional. This article is general information and does not replace an onsite assessment."
+        ]
+      ]
+    },
+    {
+      "slug": "when-to-consider-an-ac-replacement",
+      "title": "When to consider an AC replacement",
+      "category": "Cooling",
+      "image": "ac.webp",
+      "alt": "Air conditioning condenser in sunlight",
+      "summary": "Compare equipment condition and comfort priorities before making a decision.",
+      "sections": [
+        [
+          "What to consider",
+          "Ask about equipment compatibility, repair options, expected operating requirements and written scope. Avoid assuming one system suits every property."
+        ],
+        [
+          "The next step",
+          "Discuss the specific equipment, location and concerns with a qualified HVAC professional. This article is general information and does not replace an onsite assessment."
+        ]
+      ]
+    },
+    {
+      "slug": "understanding-heat-pump-options",
+      "title": "Understanding heat pump options",
+      "category": "Heating",
+      "image": "heat-pump.webp",
+      "alt": "Outdoor heat pump beside a brick home",
+      "summary": "Consider building needs when exploring heat pump heating and cooling.",
+      "sections": [
+        [
+          "What to consider",
+          "Discuss climate, insulation, existing equipment and zoning needs with a qualified professional. Confirm applicable installation requirements."
+        ],
+        [
+          "The next step",
+          "Discuss the specific equipment, location and concerns with a qualified HVAC professional. This article is general information and does not replace an onsite assessment."
+        ]
+      ]
+    },
+    {
+      "slug": "a-seasonal-maintenance-checklist",
+      "title": "A seasonal maintenance checklist",
+      "category": "Maintenance",
+      "image": "fans.webp",
+      "alt": "Industrial rooftop cooling fans",
+      "summary": "Plan professional inspection before periods of heavy use.",
+      "sections": [
+        [
+          "What to consider",
+          "Check the manufacturer’s guidance, note unusual operation, and ask which components will be inspected. Do not attempt electrical or refrigerant work yourself."
+        ],
+        [
+          "The next step",
+          "Discuss the specific equipment, location and concerns with a qualified HVAC professional. This article is general information and does not replace an onsite assessment."
+        ]
+      ]
+    },
+    {
+      "slug": "questions-to-ask-about-smart-thermostats",
+      "title": "Questions to ask about smart thermostats",
+      "category": "Controls",
+      "image": "thermostat.webp",
+      "alt": "Wall-mounted thermostat dial",
+      "summary": "Discuss compatibility, scheduling and control features.",
+      "sections": [
+        [
+          "What to consider",
+          "Explain your existing equipment and preferred comfort schedule. Ask a technician which controllers are compatible and how settings will be configured."
+        ],
+        [
+          "The next step",
+          "Discuss the specific equipment, location and concerns with a qualified HVAC professional. This article is general information and does not replace an onsite assessment."
+        ]
+      ]
+    },
+    {
+      "slug": "ductless-cooling-for-specific-rooms",
+      "title": "Ductless cooling for specific rooms",
+      "category": "Cooling",
+      "image": "mini-split.webp",
+      "alt": "Mini-split outdoor unit mounted outside a home",
+      "summary": "Learn how zoned systems can be considered for individual spaces.",
+      "sections": [
+        [
+          "What to consider",
+          "Discuss the room size, location and outdoor equipment placement with a qualified installer. Confirm access and appropriate scope."
+        ],
+        [
+          "The next step",
+          "Discuss the specific equipment, location and concerns with a qualified HVAC professional. This article is general information and does not replace an onsite assessment."
+        ]
+      ]
+    },
+    {
+      "slug": "understanding-commercial-rooftop-equipment",
+      "title": "Understanding commercial rooftop equipment",
+      "category": "Commercial",
+      "image": "rooftop.webp",
+      "alt": "Rooftop ventilation equipment",
+      "summary": "Consider service access and operating schedules in commercial buildings.",
+      "sections": [
+        [
+          "What to consider",
+          "Ask how the equipment will be assessed and how service will be coordinated around occupants, building access and safe working conditions."
+        ],
+        [
+          "The next step",
+          "Discuss the specific equipment, location and concerns with a qualified HVAC professional. This article is general information and does not replace an onsite assessment."
+        ]
+      ]
+    },
+    {
+      "slug": "indoor-air-quality-starting-points",
+      "title": "Indoor air quality starting points",
+      "category": "Air quality",
+      "image": "air-quality.webp",
+      "alt": "Illustrative air purifier",
+      "summary": "Identify filtration, humidity and ventilation concerns.",
+      "sections": [
+        [
+          "What to consider",
+          "Describe where and when you notice comfort concerns. Ask about system compatibility, filtration requirements and appropriate assessment."
+        ],
+        [
+          "The next step",
+          "Discuss the specific equipment, location and concerns with a qualified HVAC professional. This article is general information and does not replace an onsite assessment."
+        ]
+      ]
+    },
+    {
+      "slug": "why-airflow-matters",
+      "title": "Why airflow matters",
+      "category": "Ventilation",
+      "image": "ductwork.webp",
+      "alt": "Commercial HVAC ductwork and air vent",
+      "summary": "Learn how air distribution and comfort are related.",
+      "sections": [
+        [
+          "What to consider",
+          "Describe uneven room temperatures or airflow concerns. A qualified professional can review accessible ductwork and explain suitable options."
+        ],
+        [
+          "The next step",
+          "Discuss the specific equipment, location and concerns with a qualified HVAC professional. This article is general information and does not replace an onsite assessment."
+        ]
+      ]
+    },
+    {
+      "slug": "planning-an-hvac-service-schedule",
+      "title": "Planning an HVAC service schedule",
+      "category": "Commercial",
+      "image": "commercial.webp",
+      "alt": "Suspended commercial HVAC unit",
+      "summary": "Coordinate routine maintenance around building needs.",
+      "sections": [
+        [
+          "What to consider",
+          "Discuss system operating hours, occupancy, equipment access and maintenance history when preparing a service plan."
+        ],
+        [
+          "The next step",
+          "Discuss the specific equipment, location and concerns with a qualified HVAC professional. This article is general information and does not replace an onsite assessment."
+        ]
+      ]
+    },
+    {
+      "slug": "heating-season-preparation",
+      "title": "Heating season preparation",
+      "category": "Heating",
+      "image": "heating.webp",
+      "alt": "Mechanical heating system pipes and valves",
+      "summary": "Identify questions to discuss before colder weather.",
+      "sections": [
+        [
+          "What to consider",
+          "Have the equipment inspected according to manufacturer guidance and report abnormal noises or operation. Contact a qualified provider for safety concerns."
+        ],
+        [
+          "The next step",
+          "Discuss the specific equipment, location and concerns with a qualified HVAC professional. This article is general information and does not replace an onsite assessment."
+        ]
+      ]
+    },
+    {
+      "slug": "choosing-the-right-hvac-service",
+      "title": "Choosing the right HVAC service",
+      "category": "Guidance",
+      "image": "home.webp",
+      "alt": "Outdoor heat pump units at a residence",
+      "summary": "Prepare questions about service scope, qualifications and next steps.",
+      "sections": [
+        [
+          "What to consider",
+          "Ask what the provider can assess, how options are explained and how scope and fees will be confirmed before service."
+        ],
+        [
+          "The next step",
+          "Discuss the specific equipment, location and concerns with a qualified HVAC professional. This article is general information and does not replace an onsite assessment."
+        ]
+      ]
+    }
+  ],
+  "statHighlights": [
+    {
+      "value": 4,
+      "label": "Service categories"
+    },
+    {
+      "value": 3,
+      "label": "Plan examples"
+    },
+    {
+      "value": 2,
+      "label": "Property types"
+    }
+  ],
+  "homepageSectionOrder": [
+    "services",
+    "about",
+    "audience",
+    "projects",
+    "team",
+    "principles",
+    "insights",
+    "faq",
+    "plans",
+    "areas"
+  ]
+}
